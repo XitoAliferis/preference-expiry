@@ -1,0 +1,896 @@
+{
+  "verification": {
+    "histories": 96,
+    "prompt_ids": 2304,
+    "strata": {
+      "year_boundary": 32,
+      "ordinary": 32,
+      "non_year_month_boundary": 32
+    },
+    "checked_with_prior": true,
+    "verified_completions": 13824,
+    "manifests": 144,
+    "batches": 864,
+    "conditions": 6,
+    "frozen": {
+      "PROTOCOL.txt": "2be1dcf7d5dc1c6b900ba92071d1c3d2c87812b6c51e208cb0052a0f1161fe97",
+      "fixtures/wording.jsonl": "817e817266a25178cfefdc2ffa27049e52296e5b7f233b5388d19dc015e6ad9b",
+      "generate.py": "0bbac4167e414c263807a29a0d14f0baaba0bfa25fc8d260e3a4da4da2d35ce9"
+    },
+    "per_gpu_completions": {
+      "NVIDIA H200 NVL": 864,
+      "NVIDIA RTX 6000 Ada Generation": 4608,
+      "NVIDIA RTX PRO 6000 Blackwell Server Edition": 8352
+    }
+  },
+  "contrast_direction": "attached minus sentence; percentage points",
+  "primary": "4b/cutoff",
+  "replication": "8b/cutoff",
+  "method": "20,000 paired stratified percentile bootstrap draws with replacement (RNG 886). Resampling unit is the history within each of three date strata, with both phrasings, all prompts and all three decoding seeds kept together. Percentile endpoints are order statistics 500 and 19,500. Rates average equally across seeds and histories.",
+  "contrasts": [
+    {
+      "model": "4b",
+      "endpoint": "cutoff",
+      "required_correct": 4,
+      "histories": 96,
+      "history_seed_evaluations": 288,
+      "attached_passes": 144,
+      "attached_percent": 50.0,
+      "sentence_passes": 43,
+      "sentence_percent": 14.930555555555555,
+      "both": 28,
+      "attached_only": 116,
+      "sentence_only": 15,
+      "neither": 129,
+      "difference_pp": 35.06944444444444,
+      "ci_low_pp": 27.430555555555557,
+      "ci_high_pp": 43.05555555555556,
+      "by_seed": [
+        {
+          "seed": 886,
+          "histories": 96,
+          "attached_passes": 51,
+          "sentence_passes": 13,
+          "both": 9,
+          "attached_only": 42,
+          "sentence_only": 4,
+          "neither": 41
+        },
+        {
+          "seed": 1886,
+          "histories": 96,
+          "attached_passes": 45,
+          "sentence_passes": 12,
+          "both": 9,
+          "attached_only": 36,
+          "sentence_only": 3,
+          "neither": 48
+        },
+        {
+          "seed": 2886,
+          "histories": 96,
+          "attached_passes": 48,
+          "sentence_passes": 18,
+          "both": 10,
+          "attached_only": 38,
+          "sentence_only": 8,
+          "neither": 40
+        }
+      ],
+      "by_stratum": {
+        "non_year_month_boundary": {
+          "histories": 32,
+          "difference_pp": 35.416666666666664
+        },
+        "ordinary": {
+          "histories": 32,
+          "difference_pp": 45.833333333333336
+        },
+        "year_boundary": {
+          "histories": 32,
+          "difference_pp": 23.958333333333332
+        }
+      }
+    },
+    {
+      "model": "4b",
+      "endpoint": "flanks",
+      "required_correct": 8,
+      "histories": 96,
+      "history_seed_evaluations": 288,
+      "attached_passes": 156,
+      "attached_percent": 54.166666666666664,
+      "sentence_passes": 117,
+      "sentence_percent": 40.625,
+      "both": 77,
+      "attached_only": 79,
+      "sentence_only": 40,
+      "neither": 92,
+      "difference_pp": 13.541666666666666,
+      "ci_low_pp": 5.902777777777778,
+      "ci_high_pp": 21.180555555555557,
+      "by_seed": [
+        {
+          "seed": 886,
+          "histories": 96,
+          "attached_passes": 49,
+          "sentence_passes": 38,
+          "both": 24,
+          "attached_only": 25,
+          "sentence_only": 14,
+          "neither": 33
+        },
+        {
+          "seed": 1886,
+          "histories": 96,
+          "attached_passes": 53,
+          "sentence_passes": 38,
+          "both": 24,
+          "attached_only": 29,
+          "sentence_only": 14,
+          "neither": 29
+        },
+        {
+          "seed": 2886,
+          "histories": 96,
+          "attached_passes": 54,
+          "sentence_passes": 41,
+          "both": 29,
+          "attached_only": 25,
+          "sentence_only": 12,
+          "neither": 30
+        }
+      ],
+      "by_stratum": {
+        "non_year_month_boundary": {
+          "histories": 32,
+          "difference_pp": 6.25
+        },
+        "ordinary": {
+          "histories": 32,
+          "difference_pp": 20.833333333333332
+        },
+        "year_boundary": {
+          "histories": 32,
+          "difference_pp": 13.541666666666666
+        }
+      }
+    },
+    {
+      "model": "4b",
+      "endpoint": "full",
+      "required_correct": 12,
+      "histories": 96,
+      "history_seed_evaluations": 288,
+      "attached_passes": 98,
+      "attached_percent": 34.02777777777778,
+      "sentence_passes": 22,
+      "sentence_percent": 7.638888888888889,
+      "both": 13,
+      "attached_only": 85,
+      "sentence_only": 9,
+      "neither": 181,
+      "difference_pp": 26.38888888888889,
+      "ci_low_pp": 19.791666666666668,
+      "ci_high_pp": 32.986111111111114,
+      "by_seed": [
+        {
+          "seed": 886,
+          "histories": 96,
+          "attached_passes": 30,
+          "sentence_passes": 4,
+          "both": 4,
+          "attached_only": 26,
+          "sentence_only": 0,
+          "neither": 66
+        },
+        {
+          "seed": 1886,
+          "histories": 96,
+          "attached_passes": 30,
+          "sentence_passes": 7,
+          "both": 4,
+          "attached_only": 26,
+          "sentence_only": 3,
+          "neither": 63
+        },
+        {
+          "seed": 2886,
+          "histories": 96,
+          "attached_passes": 38,
+          "sentence_passes": 11,
+          "both": 5,
+          "attached_only": 33,
+          "sentence_only": 6,
+          "neither": 52
+        }
+      ],
+      "by_stratum": {
+        "non_year_month_boundary": {
+          "histories": 32,
+          "difference_pp": 26.041666666666668
+        },
+        "ordinary": {
+          "histories": 32,
+          "difference_pp": 32.291666666666664
+        },
+        "year_boundary": {
+          "histories": 32,
+          "difference_pp": 20.833333333333332
+        }
+      }
+    },
+    {
+      "model": "8b",
+      "endpoint": "cutoff",
+      "required_correct": 4,
+      "histories": 96,
+      "history_seed_evaluations": 288,
+      "attached_passes": 242,
+      "attached_percent": 84.02777777777777,
+      "sentence_passes": 120,
+      "sentence_percent": 41.666666666666664,
+      "both": 106,
+      "attached_only": 136,
+      "sentence_only": 14,
+      "neither": 32,
+      "difference_pp": 42.361111111111114,
+      "ci_low_pp": 35.763888888888886,
+      "ci_high_pp": 48.958333333333336,
+      "by_seed": [
+        {
+          "seed": 886,
+          "histories": 96,
+          "attached_passes": 84,
+          "sentence_passes": 48,
+          "both": 42,
+          "attached_only": 42,
+          "sentence_only": 6,
+          "neither": 6
+        },
+        {
+          "seed": 1886,
+          "histories": 96,
+          "attached_passes": 81,
+          "sentence_passes": 33,
+          "both": 30,
+          "attached_only": 51,
+          "sentence_only": 3,
+          "neither": 12
+        },
+        {
+          "seed": 2886,
+          "histories": 96,
+          "attached_passes": 77,
+          "sentence_passes": 39,
+          "both": 34,
+          "attached_only": 43,
+          "sentence_only": 5,
+          "neither": 14
+        }
+      ],
+      "by_stratum": {
+        "non_year_month_boundary": {
+          "histories": 32,
+          "difference_pp": 32.291666666666664
+        },
+        "ordinary": {
+          "histories": 32,
+          "difference_pp": 57.291666666666664
+        },
+        "year_boundary": {
+          "histories": 32,
+          "difference_pp": 37.5
+        }
+      }
+    },
+    {
+      "model": "8b",
+      "endpoint": "flanks",
+      "required_correct": 8,
+      "histories": 96,
+      "history_seed_evaluations": 288,
+      "attached_passes": 240,
+      "attached_percent": 83.33333333333333,
+      "sentence_passes": 201,
+      "sentence_percent": 69.79166666666667,
+      "both": 173,
+      "attached_only": 67,
+      "sentence_only": 28,
+      "neither": 20,
+      "difference_pp": 13.541666666666666,
+      "ci_low_pp": 7.291666666666667,
+      "ci_high_pp": 19.791666666666668,
+      "by_seed": [
+        {
+          "seed": 886,
+          "histories": 96,
+          "attached_passes": 78,
+          "sentence_passes": 71,
+          "both": 59,
+          "attached_only": 19,
+          "sentence_only": 12,
+          "neither": 6
+        },
+        {
+          "seed": 1886,
+          "histories": 96,
+          "attached_passes": 82,
+          "sentence_passes": 64,
+          "both": 56,
+          "attached_only": 26,
+          "sentence_only": 8,
+          "neither": 6
+        },
+        {
+          "seed": 2886,
+          "histories": 96,
+          "attached_passes": 80,
+          "sentence_passes": 66,
+          "both": 58,
+          "attached_only": 22,
+          "sentence_only": 8,
+          "neither": 8
+        }
+      ],
+      "by_stratum": {
+        "non_year_month_boundary": {
+          "histories": 32,
+          "difference_pp": 6.25
+        },
+        "ordinary": {
+          "histories": 32,
+          "difference_pp": 20.833333333333332
+        },
+        "year_boundary": {
+          "histories": 32,
+          "difference_pp": 13.541666666666666
+        }
+      }
+    },
+    {
+      "model": "8b",
+      "endpoint": "full",
+      "required_correct": 12,
+      "histories": 96,
+      "history_seed_evaluations": 288,
+      "attached_passes": 199,
+      "attached_percent": 69.09722222222223,
+      "sentence_passes": 98,
+      "sentence_percent": 34.02777777777778,
+      "both": 79,
+      "attached_only": 120,
+      "sentence_only": 19,
+      "neither": 70,
+      "difference_pp": 35.06944444444444,
+      "ci_low_pp": 28.819444444444443,
+      "ci_high_pp": 41.31944444444444,
+      "by_seed": [
+        {
+          "seed": 886,
+          "histories": 96,
+          "attached_passes": 67,
+          "sentence_passes": 39,
+          "both": 29,
+          "attached_only": 38,
+          "sentence_only": 10,
+          "neither": 19
+        },
+        {
+          "seed": 1886,
+          "histories": 96,
+          "attached_passes": 68,
+          "sentence_passes": 24,
+          "both": 22,
+          "attached_only": 46,
+          "sentence_only": 2,
+          "neither": 26
+        },
+        {
+          "seed": 2886,
+          "histories": 96,
+          "attached_passes": 64,
+          "sentence_passes": 35,
+          "both": 28,
+          "attached_only": 36,
+          "sentence_only": 7,
+          "neither": 25
+        }
+      ],
+      "by_stratum": {
+        "non_year_month_boundary": {
+          "histories": 32,
+          "difference_pp": 26.041666666666668
+        },
+        "ordinary": {
+          "histories": 32,
+          "difference_pp": 50.0
+        },
+        "year_boundary": {
+          "histories": 32,
+          "difference_pp": 29.166666666666668
+        }
+      }
+    }
+  ],
+  "prompt_diagnostics": [
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "all",
+      "query": "all",
+      "total": 3456,
+      "correct": 3062,
+      "wrong_label": 196,
+      "malformed": 4,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 194,
+      "reached_cap": 194,
+      "median_tokens": 501.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 541,
+      "wrong_label": 11,
+      "malformed": 1,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 23,
+      "reached_cap": 23,
+      "median_tokens": 365.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 399,
+      "wrong_label": 88,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 89,
+      "reached_cap": 89,
+      "median_tokens": 797.5
+    },
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 501,
+      "wrong_label": 42,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 33,
+      "reached_cap": 33,
+      "median_tokens": 605.5
+    },
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 547,
+      "wrong_label": 14,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 15,
+      "reached_cap": 15,
+      "median_tokens": 381.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 546,
+      "wrong_label": 9,
+      "malformed": 1,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 20,
+      "reached_cap": 20,
+      "median_tokens": 339.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 528,
+      "wrong_label": 32,
+      "malformed": 2,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 14,
+      "reached_cap": 14,
+      "median_tokens": 506.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "all",
+      "query": "all",
+      "total": 3456,
+      "correct": 2792,
+      "wrong_label": 386,
+      "malformed": 7,
+      "empty": 1,
+      "missing_end": 0,
+      "truncated": 270,
+      "reached_cap": 273,
+      "median_tokens": 691.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 555,
+      "wrong_label": 7,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 14,
+      "reached_cap": 14,
+      "median_tokens": 455.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 502,
+      "wrong_label": 15,
+      "malformed": 1,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 58,
+      "reached_cap": 59,
+      "median_tokens": 761.5
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 470,
+      "wrong_label": 50,
+      "malformed": 1,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 55,
+      "reached_cap": 55,
+      "median_tokens": 759.0
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 540,
+      "wrong_label": 7,
+      "malformed": 0,
+      "empty": 1,
+      "missing_end": 0,
+      "truncated": 28,
+      "reached_cap": 29,
+      "median_tokens": 566.5
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 263,
+      "wrong_label": 231,
+      "malformed": 5,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 77,
+      "reached_cap": 78,
+      "median_tokens": 876.5
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 462,
+      "wrong_label": 76,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 38,
+      "reached_cap": 38,
+      "median_tokens": 700.5
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "all",
+      "query": "all",
+      "total": 3456,
+      "correct": 3353,
+      "wrong_label": 35,
+      "malformed": 1,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 67,
+      "reached_cap": 68,
+      "median_tokens": 424.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 565,
+      "wrong_label": 2,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 9,
+      "reached_cap": 9,
+      "median_tokens": 372.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 532,
+      "wrong_label": 3,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 41,
+      "reached_cap": 42,
+      "median_tokens": 772.5
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 553,
+      "wrong_label": 13,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 10,
+      "reached_cap": 10,
+      "median_tokens": 572.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 570,
+      "wrong_label": 3,
+      "malformed": 1,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 2,
+      "reached_cap": 2,
+      "median_tokens": 312.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 573,
+      "wrong_label": 2,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 1,
+      "reached_cap": 1,
+      "median_tokens": 320.5
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 560,
+      "wrong_label": 12,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 4,
+      "reached_cap": 4,
+      "median_tokens": 428.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "all",
+      "query": "all",
+      "total": 3456,
+      "correct": 3094,
+      "wrong_label": 46,
+      "malformed": 0,
+      "empty": 2,
+      "missing_end": 0,
+      "truncated": 314,
+      "reached_cap": 316,
+      "median_tokens": 702.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 565,
+      "wrong_label": 0,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 11,
+      "reached_cap": 11,
+      "median_tokens": 601.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 444,
+      "wrong_label": 6,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 126,
+      "reached_cap": 126,
+      "median_tokens": 1072.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 511,
+      "wrong_label": 6,
+      "malformed": 0,
+      "empty": 1,
+      "missing_end": 0,
+      "truncated": 58,
+      "reached_cap": 59,
+      "median_tokens": 818.5
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "query": "q1",
+      "total": 576,
+      "correct": 567,
+      "wrong_label": 0,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 9,
+      "reached_cap": 9,
+      "median_tokens": 527.5
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "query": "q2",
+      "total": 576,
+      "correct": 462,
+      "wrong_label": 26,
+      "malformed": 0,
+      "empty": 1,
+      "missing_end": 0,
+      "truncated": 87,
+      "reached_cap": 88,
+      "median_tokens": 744.0
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "query": "q3",
+      "total": 576,
+      "correct": 545,
+      "wrong_label": 8,
+      "malformed": 0,
+      "empty": 0,
+      "missing_end": 0,
+      "truncated": 23,
+      "reached_cap": 23,
+      "median_tokens": 595.0
+    }
+  ],
+  "cutoff_both_orders_by_meaning": [
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "passes": 157,
+      "history_seed_evaluations": 288
+    },
+    {
+      "model": "4b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "passes": 259,
+      "history_seed_evaluations": 288
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "passes": 219,
+      "history_seed_evaluations": 288
+    },
+    {
+      "model": "4b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "passes": 57,
+      "history_seed_evaluations": 288
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "exclusive",
+      "passes": 245,
+      "history_seed_evaluations": 288
+    },
+    {
+      "model": "8b",
+      "phrasing": "attached",
+      "meaning": "inclusive",
+      "passes": 285,
+      "history_seed_evaluations": 288
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "exclusive",
+      "passes": 174,
+      "history_seed_evaluations": 288
+    },
+    {
+      "model": "8b",
+      "phrasing": "sentence",
+      "meaning": "inclusive",
+      "passes": 191,
+      "history_seed_evaluations": 288
+    }
+  ]
+}

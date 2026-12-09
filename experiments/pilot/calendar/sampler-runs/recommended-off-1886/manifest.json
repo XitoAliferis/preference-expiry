@@ -1,0 +1,42 @@
+{
+  "checkpoint": "4b",
+  "mode": "off",
+  "model_id": "Qwen/Qwen3-4B",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "fixture_sha256": "de4a95e90f4036d4dea68872098896d68fb670bc5156342757372d183934cb4d",
+  "count": 400,
+  "settings": {
+    "name": "word_sampled",
+    "layout": "no_list",
+    "answer_type": "word",
+    "method": "generate",
+    "sample": true,
+    "thinking": false,
+    "max_new_tokens": 1536
+  },
+  "batch_size": 16,
+  "batch_seed": "seed + zero-based first fixture row in batch",
+  "source_hashes": {
+    "checkpoints.py": "19bd307e2bd426365809bf2f873546b248ef9c3e5ed25c4a9ba5c35f88dc1b08",
+    "run_protocol.py": "32daa56ed949d9f50555136e73e5c431714f261e2e8e7536ec37e7d1d34e5500",
+    "protocols.py": "accd951a801206125c3023c59fb8a16a39afd57da4633131993f15e0f069cc30",
+    "grade.py": "47be078957eb7a85cd52036fe2600aef1deee46473c1c5ee7b49958c67929c2b"
+  },
+  "run_extension_sha256": "bfebd8d03cba5b9a17e1fb4be370eb657b3721023d0768d70e8daadad3397f27",
+  "sampler_check_sha256": "39aa6575d369b2725da3a534862fdbbaddaed2b9510c8af03f25ed13af902589",
+  "predictions_file": "predictions.jsonl",
+  "sampler": "recommended-off",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0
+  },
+  "seed": 1886,
+  "predictions_sha256": "556623838f86af0dba920a697d7a34190f4c90efd784940ea4521dffa81c1562",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.23.0",
+  "gpu": "NVIDIA H200 NVL",
+  "dtype": "torch.float16",
+  "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+}

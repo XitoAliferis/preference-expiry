@@ -1,0 +1,13 @@
+{
+  "files": {
+    "plan.jsonl": "eee3516c67a5ea38fe0e5109933fd6a8902543f981ba178c75be5103b81b0b78",
+    "bundles/main.jsonl": "a5168dccecdacb9a79cfb974f904081ab3812be7bd03ef79635cb9b66f4c5e66",
+    "bundles/legacy.jsonl": "003a8bced87618c33d20dcf84efbf0bd4372b1c364c083d9ee4d9d7365377fa4",
+    "fixtures/main.jsonl": "b788ad7d78aee96110c1fbc397c054eb9c411d66c6c6c9f330827a49b78ccc40",
+    "fixtures/component.jsonl": "2606b8fcca7a8e0568a973fe8026ee4a4a06804b8d4fba91ab8901fd7a57245b",
+    "fixtures/inclusion.jsonl": "2c3a027c9387e31e5ecdbb0bb38fba97e950774799f53f4865c763e4de6efce9",
+    "fixtures/status.jsonl": "9f461d3eadb397f855a74151d42d85be0982216b1cdd63d1b07472b22d56e2a8",
+    "fixtures/legacy.jsonl": "78e99d990c60347eaf53938fe797724de36ca562b96f086e0e0743b0b7cacffe"
+  },
+  "completions": 329088
+}

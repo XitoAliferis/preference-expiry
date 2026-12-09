@@ -1,0 +1,40 @@
+{
+  "checkpoint": "1.7b",
+  "mode": "off",
+  "seed": 1886,
+  "fixture_sha256": "78e99d990c60347eaf53938fe797724de36ca562b96f086e0e0743b0b7cacffe",
+  "count": 192,
+  "model_id": "Qwen/Qwen3-1.7B",
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "settings": {
+    "name": "word_sampled",
+    "layout": "no_list",
+    "answer_type": "word",
+    "method": "generate",
+    "sample": true,
+    "thinking": false,
+    "max_new_tokens": 1536
+  },
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0
+  },
+  "batch_size": 16,
+  "batch_seed": "seed + zero-based first fixture row in batch",
+  "source_hashes": {
+    "checkpoints.py": "19bd307e2bd426365809bf2f873546b248ef9c3e5ed25c4a9ba5c35f88dc1b08",
+    "run_protocol.py": "32daa56ed949d9f50555136e73e5c431714f261e2e8e7536ec37e7d1d34e5500",
+    "protocols.py": "accd951a801206125c3023c59fb8a16a39afd57da4633131993f15e0f069cc30",
+    "grade.py": "47be078957eb7a85cd52036fe2600aef1deee46473c1c5ee7b49958c67929c2b"
+  },
+  "run_extension_sha256": "bfebd8d03cba5b9a17e1fb4be370eb657b3721023d0768d70e8daadad3397f27",
+  "predictions_file": "predictions.jsonl",
+  "predictions_sha256": "f141ac6b4a974f4d9cee56436b0db383d5a67f6e0b7ef628821966a70fecacde",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.23.0",
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "dtype": "torch.float16",
+  "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+}

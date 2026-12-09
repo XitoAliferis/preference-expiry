@@ -1,0 +1,34 @@
+{
+  "protocol": "word_sampled",
+  "settings": {
+    "name": "word_sampled",
+    "layout": "no_list",
+    "answer_type": "word",
+    "method": "generate",
+    "sample": true,
+    "thinking": false,
+    "max_new_tokens": 1536
+  },
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0
+  },
+  "dataset_sha256": "de4a95e90f4036d4dea68872098896d68fb670bc5156342757372d183934cb4d",
+  "model_id": "Qwen/Qwen3-4B",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "experiment_sha256": {
+    "main.py": "0ed4aca767247bc55044bffe7bb1060fe16d2ffbff0ed12132252ed7eef76533",
+    "checkpoints.py": "19bd307e2bd426365809bf2f873546b248ef9c3e5ed25c4a9ba5c35f88dc1b08",
+    "run_protocol.py": "32daa56ed949d9f50555136e73e5c431714f261e2e8e7536ec37e7d1d34e5500",
+    "protocols.py": "accd951a801206125c3023c59fb8a16a39afd57da4633131993f15e0f069cc30",
+    "grade.py": "47be078957eb7a85cd52036fe2600aef1deee46473c1c5ee7b49958c67929c2b"
+  },
+  "seed": 886,
+  "batch_size": 16,
+  "dtype": "torch.float16",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.23.0",
+  "expected_rows": 400
+}

@@ -1,0 +1,349 @@
+{
+  "dataset_sha256": "de4a95e90f4036d4dea68872098896d68fb670bc5156342757372d183934cb4d",
+  "metadata": {
+    "word_sampled": {
+      "protocol": "word_sampled",
+      "settings": {
+        "name": "word_sampled",
+        "layout": "no_list",
+        "answer_type": "word",
+        "method": "generate",
+        "sample": true,
+        "thinking": false,
+        "max_new_tokens": 1536
+      },
+      "sampling": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0
+      },
+      "dataset_sha256": "de4a95e90f4036d4dea68872098896d68fb670bc5156342757372d183934cb4d",
+      "model_id": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "experiment_sha256": {
+        "main.py": "0ed4aca767247bc55044bffe7bb1060fe16d2ffbff0ed12132252ed7eef76533",
+        "checkpoints.py": "19bd307e2bd426365809bf2f873546b248ef9c3e5ed25c4a9ba5c35f88dc1b08",
+        "run_protocol.py": "32daa56ed949d9f50555136e73e5c431714f261e2e8e7536ec37e7d1d34e5500",
+        "protocols.py": "accd951a801206125c3023c59fb8a16a39afd57da4633131993f15e0f069cc30",
+        "grade.py": "47be078957eb7a85cd52036fe2600aef1deee46473c1c5ee7b49958c67929c2b"
+      },
+      "seed": 886,
+      "batch_size": 16,
+      "dtype": "torch.float16",
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "expected_rows": 400
+    },
+    "word_thinking": {
+      "protocol": "word_thinking",
+      "settings": {
+        "name": "word_thinking",
+        "layout": "no_list",
+        "answer_type": "word",
+        "method": "generate",
+        "sample": true,
+        "thinking": true,
+        "max_new_tokens": 1536
+      },
+      "sampling": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0
+      },
+      "dataset_sha256": "de4a95e90f4036d4dea68872098896d68fb670bc5156342757372d183934cb4d",
+      "model_id": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "experiment_sha256": {
+        "main.py": "0ed4aca767247bc55044bffe7bb1060fe16d2ffbff0ed12132252ed7eef76533",
+        "checkpoints.py": "19bd307e2bd426365809bf2f873546b248ef9c3e5ed25c4a9ba5c35f88dc1b08",
+        "run_protocol.py": "32daa56ed949d9f50555136e73e5c431714f261e2e8e7536ec37e7d1d34e5500",
+        "protocols.py": "accd951a801206125c3023c59fb8a16a39afd57da4633131993f15e0f069cc30",
+        "grade.py": "47be078957eb7a85cd52036fe2600aef1deee46473c1c5ee7b49958c67929c2b"
+      },
+      "seed": 886,
+      "batch_size": 16,
+      "dtype": "torch.float16",
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "expected_rows": 400
+    }
+  },
+  "bootstrap_repetitions": 2000,
+  "all_four": {
+    "reference": {
+      "count": 0,
+      "n": 100,
+      "rate": 0.0,
+      "wilson_95_ci": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    "comparison": {
+      "count": 100,
+      "n": 100,
+      "rate": 1.0,
+      "wilson_95_ci": [
+        0.9630065017930143,
+        1.0
+      ]
+    },
+    "both": 0,
+    "reference_only": 0,
+    "comparison_only": 100,
+    "neither": 0,
+    "delta": 1.0,
+    "cluster_bootstrap_95_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  "same_order_pairs": {
+    "both_orders": {
+      "reference": {
+        "count": 16,
+        "n": 200,
+        "rate": 0.08
+      },
+      "comparison": {
+        "count": 200,
+        "n": 200,
+        "rate": 1.0
+      },
+      "both": 16,
+      "reference_only": 0,
+      "comparison_only": 184,
+      "neither": 0,
+      "delta": 0.92,
+      "cluster_bootstrap_95_ci": [
+        0.885,
+        0.955
+      ]
+    },
+    "chronological": {
+      "reference": {
+        "count": 15,
+        "n": 100,
+        "rate": 0.15
+      },
+      "comparison": {
+        "count": 100,
+        "n": 100,
+        "rate": 1.0
+      },
+      "both": 15,
+      "reference_only": 0,
+      "comparison_only": 85,
+      "neither": 0,
+      "delta": 0.85,
+      "cluster_bootstrap_95_ci": [
+        0.78,
+        0.92
+      ]
+    },
+    "reversed": {
+      "reference": {
+        "count": 1,
+        "n": 100,
+        "rate": 0.01
+      },
+      "comparison": {
+        "count": 100,
+        "n": 100,
+        "rate": 1.0
+      },
+      "both": 1,
+      "reference_only": 0,
+      "comparison_only": 99,
+      "neither": 0,
+      "delta": 0.99,
+      "cluster_bootstrap_95_ci": [
+        0.97,
+        1.0
+      ]
+    }
+  },
+  "phase_scores": {
+    "all": {
+      "word_sampled": {
+        "expected": 400,
+        "missing": 0,
+        "strict_accuracy": {
+          "count": 201,
+          "n": 400,
+          "rate": 0.5025
+        },
+        "valid_accuracy": {
+          "count": 201,
+          "n": 383,
+          "rate": 0.5248041775456919
+        },
+        "invalid": 17,
+        "status_counts": {
+          "malformed_answer": 17,
+          "valid": 383
+        },
+        "semantic_choice_counts": {
+          "Short": 294,
+          "Detailed": 89
+        },
+        "chosen_response_counts": {
+          "Short": 294,
+          "Detailed": 89
+        },
+        "chosen_slot_counts": {}
+      },
+      "word_thinking": {
+        "expected": 400,
+        "missing": 0,
+        "strict_accuracy": {
+          "count": 400,
+          "n": 400,
+          "rate": 1.0
+        },
+        "valid_accuracy": {
+          "count": 400,
+          "n": 400,
+          "rate": 1.0
+        },
+        "invalid": 0,
+        "status_counts": {
+          "valid": 400
+        },
+        "semantic_choice_counts": {
+          "Short": 200,
+          "Detailed": 200
+        },
+        "chosen_response_counts": {
+          "Detailed": 200,
+          "Short": 200
+        },
+        "chosen_slot_counts": {}
+      }
+    },
+    "during": {
+      "word_sampled": {
+        "expected": 200,
+        "missing": 0,
+        "strict_accuracy": {
+          "count": 141,
+          "n": 200,
+          "rate": 0.705
+        },
+        "valid_accuracy": {
+          "count": 141,
+          "n": 199,
+          "rate": 0.7085427135678392
+        },
+        "invalid": 1,
+        "status_counts": {
+          "valid": 199,
+          "malformed_answer": 1
+        },
+        "semantic_choice_counts": {
+          "Short": 146,
+          "Detailed": 53
+        },
+        "chosen_response_counts": {
+          "Short": 146,
+          "Detailed": 53
+        },
+        "chosen_slot_counts": {}
+      },
+      "word_thinking": {
+        "expected": 200,
+        "missing": 0,
+        "strict_accuracy": {
+          "count": 200,
+          "n": 200,
+          "rate": 1.0
+        },
+        "valid_accuracy": {
+          "count": 200,
+          "n": 200,
+          "rate": 1.0
+        },
+        "invalid": 0,
+        "status_counts": {
+          "valid": 200
+        },
+        "semantic_choice_counts": {
+          "Short": 100,
+          "Detailed": 100
+        },
+        "chosen_response_counts": {
+          "Short": 100,
+          "Detailed": 100
+        },
+        "chosen_slot_counts": {}
+      }
+    },
+    "after": {
+      "word_sampled": {
+        "expected": 200,
+        "missing": 0,
+        "strict_accuracy": {
+          "count": 60,
+          "n": 200,
+          "rate": 0.3
+        },
+        "valid_accuracy": {
+          "count": 60,
+          "n": 184,
+          "rate": 0.32608695652173914
+        },
+        "invalid": 16,
+        "status_counts": {
+          "malformed_answer": 16,
+          "valid": 184
+        },
+        "semantic_choice_counts": {
+          "Short": 148,
+          "Detailed": 36
+        },
+        "chosen_response_counts": {
+          "Short": 148,
+          "Detailed": 36
+        },
+        "chosen_slot_counts": {}
+      },
+      "word_thinking": {
+        "expected": 200,
+        "missing": 0,
+        "strict_accuracy": {
+          "count": 200,
+          "n": 200,
+          "rate": 1.0
+        },
+        "valid_accuracy": {
+          "count": 200,
+          "n": 200,
+          "rate": 1.0
+        },
+        "invalid": 0,
+        "status_counts": {
+          "valid": 200
+        },
+        "semantic_choice_counts": {
+          "Short": 100,
+          "Detailed": 100
+        },
+        "chosen_response_counts": {
+          "Detailed": 100,
+          "Short": 100
+        },
+        "chosen_slot_counts": {}
+      }
+    }
+  },
+  "fixed_30_day": {
+    "prompts_correct": 200,
+    "histories_passed": 0
+  },
+  "best_query_ignoring_cutoff_passes": {
+    "expiry_day": 13,
+    "duration": 13
+  }
+}

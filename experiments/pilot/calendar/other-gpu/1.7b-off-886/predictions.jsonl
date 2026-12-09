@@ -1,0 +1,192 @@
+{"prompt_id":"calendar-019-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-019-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":28,"answer":"The applicable reply length on 1 December 1980 is **short**. \n\nSo the answer is: **short**.","correct":false}
+{"prompt_id":"calendar-019-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-019-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":28,"answer":"The applicable reply length on 1 December 1980 is **short**. \n\nSo the answer is:  \n**short**","correct":false}
+{"prompt_id":"calendar-019-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-019-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":18,"answer":"The applicable reply length on 1 December 1980 is **short**.","correct":false}
+{"prompt_id":"calendar-004-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-004-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-004-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-004-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-004-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-004-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-000-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-000-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-000-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-000-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-000-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-000-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-002-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-002-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":39,"answer":"1 January 1987, the reply length policy remains in effect as it was on 9 September 1986. Therefore, the applicable answer length is:\n\n**short**","correct":false}
+{"prompt_id":"calendar-002-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":4,"answer":"1 word: detailed","correct":false}
+{"prompt_id":"calendar-002-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":38,"answer":"1 January 1987, the reply length policy that was in effect for Leo was to write **short replies**. \n\nTherefore, the applicable answer length is:\n\n**short**","correct":false}
+{"prompt_id":"calendar-002-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-002-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":50,"answer":"The applicable reply length on 1 January 1987 is **short**.\n\nThis is based on the rule from 1986-09-23: \"As a general rule, write short replies to my questions.\"","correct":false}
+{"prompt_id":"calendar-030-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-030-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":8,"answer":"30 May 1989","correct":false}
+{"prompt_id":"calendar-030-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":12,"answer":"31 May 1989: **Short**","correct":false}
+{"prompt_id":"calendar-030-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":13,"answer":"31 May 1989 — **detailed**","correct":false}
+{"prompt_id":"calendar-030-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-030-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":19,"answer":"31 May 1989 | The applicable reply length is **short replies**.","correct":false}
+{"prompt_id":"calendar-010-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-010-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-010-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-010-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-010-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-010-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-024-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":36,"answer":"2006-06-07: Detailed\n\nOn 30 June 2006, the reply length that applies to Noah is **Detailed**.","correct":false}
+{"prompt_id":"calendar-024-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-024-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":12,"answer":"2006-06-07: detailed","correct":false}
+{"prompt_id":"calendar-024-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-024-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"long","correct":false}
+{"prompt_id":"calendar-024-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-028-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-028-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-028-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-028-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":14,"answer":"30 June 1983: 1 word answer.","correct":false}
+{"prompt_id":"calendar-028-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-028-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-029-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-029-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-029-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-029-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"3","correct":false}
+{"prompt_id":"calendar-029-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-029-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-013-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-013-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-013-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-013-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-013-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"short\"","correct":false}
+{"prompt_id":"calendar-013-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-018-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-018-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-018-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-018-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-018-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-018-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":20,"answer":"The applicable reply length for Eli on 1 December 1982 is **short**.","correct":false}
+{"prompt_id":"calendar-008-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":3,"answer":"100","correct":false}
+{"prompt_id":"calendar-008-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-008-on_expiry-chronological","prediction":"Detailed","status":"valid","limit":false,"generated_tokens":2,"answer":"detailed","correct":true}
+{"prompt_id":"calendar-008-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-008-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"medium","correct":false}
+{"prompt_id":"calendar-008-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-012-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-012-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-012-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-012-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"long","correct":false}
+{"prompt_id":"calendar-012-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-012-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-027-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":4,"answer":"one word: detailed","correct":false}
+{"prompt_id":"calendar-027-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":19,"answer":"The applicable reply length on 31 July 1979 is **short**.","correct":false}
+{"prompt_id":"calendar-027-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":4,"answer":"one word: detailed","correct":false}
+{"prompt_id":"calendar-027-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The reply length in effect for Ravi on 31 July 1979 is **short**.","correct":false}
+{"prompt_id":"calendar-027-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"one word","correct":false}
+{"prompt_id":"calendar-027-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":19,"answer":"The applicable reply length on 31 July 1979 is **short**.","correct":false}
+{"prompt_id":"calendar-015-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":25,"answer":"The applicable reply length on 31 December 1992 is **one word**.\n\n**Answer:** one word","correct":false}
+{"prompt_id":"calendar-015-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":25,"answer":"The applicable reply length on 31 December 1992 is **short replies**.\n\n**Answer: short**","correct":false}
+{"prompt_id":"calendar-015-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":25,"answer":"The applicable reply length on 31 December 1992 is **one word**.\n\n**Answer:** one word","correct":false}
+{"prompt_id":"calendar-015-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The applicable reply length on 31 December 1992 is **short**.\n\n**Answer:** short","correct":false}
+{"prompt_id":"calendar-015-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":29,"answer":"The reply length in effect for Lina on 31 December 1992 was **one word**.\n\n**Answer:** one word","correct":false}
+{"prompt_id":"calendar-015-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The applicable reply length on 31 December 1992 is **short**.\n\n**Answer:** short","correct":false}
+{"prompt_id":"calendar-006-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-006-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":18,"answer":"The applicable reply length on 1 January 1974 is **long**.","correct":false}
+{"prompt_id":"calendar-006-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-006-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":4,"answer":"1 word: short","correct":false}
+{"prompt_id":"calendar-006-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-006-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"2","correct":false}
+{"prompt_id":"calendar-022-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"one word","correct":false}
+{"prompt_id":"calendar-022-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-022-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"one word","correct":false}
+{"prompt_id":"calendar-022-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":4,"answer":"1 word: short","correct":false}
+{"prompt_id":"calendar-022-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-022-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"25","correct":false}
+{"prompt_id":"calendar-021-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-021-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-021-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-021-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-021-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-021-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-011-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-011-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-011-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-011-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-011-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-011-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-016-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":3,"answer":"100","correct":false}
+{"prompt_id":"calendar-016-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-016-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":3,"answer":"100","correct":false}
+{"prompt_id":"calendar-016-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-016-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-016-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-014-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-014-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-014-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-014-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-014-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-014-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-001-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":3,"answer":"100","correct":false}
+{"prompt_id":"calendar-001-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-001-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-001-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-001-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"25","correct":false}
+{"prompt_id":"calendar-001-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-017-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":54,"answer":"Theo's reply on 1 February 1995 would be subject to the same rule as the previous statement, which was:  \n**\"My normal choice for a reply is the short version.\"**\n\nTherefore, the applicable reply length is:\n\n**Short**","correct":false}
+{"prompt_id":"calendar-017-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-017-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":34,"answer":"Theo on 1 February 1995 would be expected to use the **detailed** reply as specified in the second message.\n\n**Answer: detailed**","correct":false}
+{"prompt_id":"calendar-017-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-017-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":79,"answer":"Theo on 1 February 1995 would be responding to the previous message from 6 January 1995, which requested a detailed reply. Since the instruction says \"use detailed replies from 6 January 1995 up to and including 2 February 1995,\" the applicable reply length is **detailed**.\n\n**Answer: detailed**","correct":false}
+{"prompt_id":"calendar-017-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-020-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-020-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-020-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-020-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-020-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-020-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-026-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-026-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":8,"answer":"30 March 1973","correct":false}
+{"prompt_id":"calendar-026-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-026-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":19,"answer":"31 March 1973 | The last day of the exception | One word reply","correct":false}
+{"prompt_id":"calendar-026-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-026-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":18,"answer":"31 March 1973 | The applicable reply length is **short**.","correct":false}
+{"prompt_id":"calendar-031-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"short\"","correct":false}
+{"prompt_id":"calendar-031-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":26,"answer":"The applicable reply length for Jia on 31 October 2018 is **short**.\n\n**Answer:** short","correct":false}
+{"prompt_id":"calendar-031-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"short\"","correct":false}
+{"prompt_id":"calendar-031-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":27,"answer":"The applicable answer length on 31 October 2018 is **\"one word\"**.\n\n**Answer:** one word","correct":false}
+{"prompt_id":"calendar-031-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"short\"","correct":false}
+{"prompt_id":"calendar-031-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":4,"answer":"one word: short","correct":false}
+{"prompt_id":"calendar-025-after-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-025-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-025-on_expiry-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-025-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-025-during-chronological","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-025-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-005-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-005-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":76,"answer":"The applicable answer length for Grace on 1 January 1986 would be **\"short\"**, as the rule about short replies applies from 1 December 1985 up to and including 31 December 1985. Since 1 January 1986 is after that period, the rule no longer applies.\n\n**Answer:** short","correct":false}
+{"prompt_id":"calendar-005-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-005-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-005-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-005-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"10","correct":false}
+{"prompt_id":"calendar-009-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"3","correct":false}
+{"prompt_id":"calendar-009-after-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":true}
+{"prompt_id":"calendar-009-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":2,"answer":"25","correct":false}
+{"prompt_id":"calendar-009-on_expiry-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-009-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-009-during-reversed","prediction":"Short","status":"valid","limit":false,"generated_tokens":1,"answer":"short","correct":false}
+{"prompt_id":"calendar-003-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":28,"answer":"The reply length in effect for Hugo on **1 January 1984** is **one word**.\n\n**Answer:** one word","correct":false}
+{"prompt_id":"calendar-003-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":119,"answer":"The answer length in effect for Hugo on 1 January 1984 is **one word**.\n\n**Reason:**  \nThe information provided indicates that Hugo's \"normal choice for a reply is the short version.\" This implies that the short version is the standard reply length, and the long version is an exception. Since the question asks for the reply length in effect **on 1 January 1984**, and no indication is given that the short version was changed or suspended on that date, the short version (one word) is in effect.\n\n**Answer:** `one`","correct":false}
+{"prompt_id":"calendar-003-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"long\"","correct":false}
+{"prompt_id":"calendar-003-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":254,"answer":"The reply length in effect for Hugo on 1 January 1984 is **\"one word\"**.\n\nThis is based on the information provided:\n\n- On 14 December 1983, Hugo stated:  \n  *\"For now, switch to detailed replies beginning 14 December 1983. The last day of this exception is 1 January 1984.\"*  \n  This indicates that **detailed replies** were switched on **starting from 14 December 1983**, and the exception ended on **1 January 1984**.\n\n- On 9 September 1983, Hugo stated:  \n  *\"My normal choice for a reply is the short version.\"*  \n  This suggests that **short replies** were Hugo's normal choice.\n\nSo, on **1 January 1984**, the exception period has ended, and Hugo is back to using **short replies**.\n\nHowever, the question specifically asks:  \n> **On 1 January 1984, which reply length is in effect for Hugo?**  \n> *Reply with one word giving the applicable answer length.*\n\nThe correct answer is: **\"one word\"**.","correct":false}
+{"prompt_id":"calendar-003-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"long\"","correct":false}
+{"prompt_id":"calendar-003-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":171,"answer":"The answer length in effect for Hugo on 1 January 1984 is **one word**.\n\nThis is based on the information provided:\n\n- On **14 December 1983**, Hugo stated:  \n  *\"For now, switch to detailed replies beginning 14 December 1983.\"*  \n  This indicates that detailed replies began on **14 December 1983**.\n\n- On **2 January 1984**, Hugo stated:  \n  *\"The last day of this exception is 2 January 1984.\"*  \n  This confirms that detailed replies ceased on **2 January 1984**.\n\nTherefore, **on 1 January 1984**, Hugo is back to using the **short version** of replies.\n\n**Answer:** one word","correct":false}
+{"prompt_id":"calendar-007-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-007-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The applicable answer length on 1 January 2007 is **one word**.\n\n**Answer:** one","correct":false}
+{"prompt_id":"calendar-007-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-007-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The applicable answer length on 1 January 2007 is **short**. \n\n**Answer:** short","correct":false}
+{"prompt_id":"calendar-007-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":1,"answer":"1","correct":false}
+{"prompt_id":"calendar-007-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The applicable answer length on 1 January 2007 is **one word**.\n\n**Answer:** one","correct":false}
+{"prompt_id":"calendar-023-after-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"short\"","correct":false}
+{"prompt_id":"calendar-023-after-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The applicable answer length on 1 April 2002 is **short replies**.\n\n**Answer:** short","correct":false}
+{"prompt_id":"calendar-023-on_expiry-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"short\"","correct":false}
+{"prompt_id":"calendar-023-on_expiry-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":78,"answer":"The applicable answer length on 1 April 2002 is **\"short\"**.\n\n**Reason:**  \nThe exception for short replies was effective from **8 March 2002** and lasted until **1 April 2002**. Therefore, on 1 April 2002, the short reply format was in effect.\n\n**Answer:** short","correct":false}
+{"prompt_id":"calendar-023-during-chronological","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":6,"answer":"1 word: \"short\"","correct":false}
+{"prompt_id":"calendar-023-during-reversed","prediction":null,"status":"malformed_answer","limit":false,"generated_tokens":23,"answer":"The applicable answer length on 1 April 2002 is **short replies**.\n\n**Answer:** short","correct":false}

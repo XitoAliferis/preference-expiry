@@ -1,0 +1,163 @@
+{
+  "scope": "Exploratory diagnostics only. Primary grades are unchanged.",
+  "formats": {
+    "letter_list_word_answer": {
+      "cases": 1200,
+      "primary_correct": 0,
+      "invalid_statuses": {
+        "malformed_answer": 1200
+      },
+      "common_invalid_answer_lines": [
+        [
+          "a. short",
+          366
+        ],
+        [
+          "next: short",
+          232
+        ],
+        [
+          "b. detailed",
+          227
+        ],
+        [
+          "next detailed",
+          169
+        ],
+        [
+          "next: detailed",
+          118
+        ],
+        [
+          "next",
+          64
+        ],
+        [
+          "next short",
+          14
+        ],
+        [
+          "next b. detailed",
+          5
+        ],
+        [
+          "a. detailed",
+          3
+        ],
+        [
+          "next: b",
+          2
+        ]
+      ],
+      "exploratory_recoveries": 1126,
+      "exploratory_additional_correct": 590
+    },
+    "word_no_list": {
+      "cases": 1200,
+      "primary_correct": 611,
+      "invalid_statuses": {
+        "malformed_answer": 7
+      },
+      "common_invalid_answer_lines": [
+        [
+          "d",
+          7
+        ]
+      ],
+      "exploratory_recoveries": 0,
+      "exploratory_additional_correct": 0
+    },
+    "word_sampled": {
+      "cases": 1200,
+      "primary_correct": 591,
+      "invalid_statuses": {
+        "malformed_answer": 25
+      },
+      "common_invalid_answer_lines": [
+        [
+          "d",
+          18
+        ],
+        [
+          "1",
+          5
+        ],
+        [
+          "may",
+          1
+        ],
+        [
+          "15",
+          1
+        ]
+      ],
+      "exploratory_recoveries": 0,
+      "exploratory_additional_correct": 0
+    },
+    "word_thinking": {
+      "cases": 1200,
+      "primary_correct": 402,
+      "invalid_statuses": {
+        "malformed_answer": 531,
+        "thinking_truncated": 12
+      },
+      "common_invalid_answer_lines": [
+        [
+          "s",
+          134
+        ],
+        [
+          "d",
+          129
+        ],
+        [
+          "1",
+          103
+        ],
+        [
+          "long",
+          28
+        ],
+        [
+          "10",
+          18
+        ],
+        [
+          "2",
+          18
+        ],
+        [
+          "longer",
+          13
+        ],
+        [
+          "",
+          12
+        ],
+        [
+          "5",
+          9
+        ],
+        [
+          "14",
+          7
+        ],
+        [
+          "12",
+          6
+        ],
+        [
+          "18",
+          5
+        ]
+      ],
+      "exploratory_recoveries": 41,
+      "exploratory_additional_correct": 22
+    }
+  },
+  "candidate_mass_median": {
+    "logits_a_short": 0.9919120648756015,
+    "logits_a_detailed": 0.988299570734305,
+    "logits_words": 0.050466811718032245
+  }
+}

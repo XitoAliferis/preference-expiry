@@ -1,0 +1,421 @@
+comparison,model,mode,seed,detail,endpoint,history_seed_evaluations,left_passes,right_passes,left_only,right_only,difference_pp,ci_low_pp,ci_high_pp,ci_status
+thinking on minus off,0.6b,on,886,all,all,768,0,0,0,0,0.000000,,,no observed discordances
+thinking on minus off,0.6b,on,886,all,target,768,0,2,0,2,0.260417,0.000000,0.651042,"20,000 stratified pair bootstrap draws"
+thinking on minus off,0.6b,on,886,all,flanks,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,all,target,384,1,1,1,1,0.000000,-0.781250,0.781250,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,december_last,target,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,january_first,target,96,1,0,1,0,-1.041667,-3.125000,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+thinking on minus off,0.6b,on,1886,all,all,768,0,0,0,0,0.000000,,,no observed discordances
+thinking on minus off,0.6b,on,1886,all,target,768,0,3,0,3,0.390625,0.000000,0.911458,"20,000 stratified pair bootstrap draws"
+thinking on minus off,0.6b,on,1886,all,flanks,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,1886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,all,target,384,2,1,2,1,-0.260417,-1.302083,0.520833,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,1886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,december_last,target,96,1,0,1,0,-1.041667,-3.125000,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,1886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,january_first,target,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,1886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,1886,other_month_last,target,96,1,0,1,0,-1.041667,-3.125000,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,1886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+thinking on minus off,0.6b,on,2886,all,all,768,0,0,0,0,0.000000,,,no observed discordances
+thinking on minus off,0.6b,on,2886,all,target,768,0,5,0,5,0.651042,0.130208,1.302083,"20,000 stratified pair bootstrap draws"
+thinking on minus off,0.6b,on,2886,all,flanks,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,off,2886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,all,target,384,1,4,1,4,0.781250,-0.260417,2.083333,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,2886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,december_last,target,96,1,0,1,0,-1.041667,-3.125000,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,2886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,january_first,target,96,0,3,0,3,3.125000,0.000000,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,2886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,other_month_first,target,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,0.6b,on,2886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,0.6b,on,2886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+thinking on minus off,1.7b,on,886,all,all,768,0,17,0,17,2.213542,1.302083,3.255208,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,886,all,target,768,0,118,0,118,15.364583,12.760417,18.098958,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,886,all,flanks,768,0,32,0,32,4.166667,2.734375,5.859375,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,off,886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,1.7b,off,886,0.6b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,on,886,all,all,384,8,9,8,9,0.260417,-1.822917,2.343750,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,all,target,384,61,57,47,43,-1.041667,-5.729167,3.645833,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,all,flanks,384,13,19,9,15,1.562500,-0.781250,4.166667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,december_last,all,96,0,2,0,2,2.083333,0.000000,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,december_last,target,96,14,12,12,10,-2.083333,-11.458333,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,december_last,flanks,96,1,4,1,4,3.125000,-1.041667,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,january_first,all,96,1,1,1,1,0.000000,-3.125000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,january_first,target,96,12,12,10,10,0.000000,-9.375000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,january_first,flanks,96,2,4,1,3,2.083333,-2.083333,6.250000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,other_month_first,all,96,1,3,1,3,2.083333,-2.083333,6.250000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,other_month_first,target,96,13,20,9,16,7.291667,-3.125000,17.708333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,other_month_first,flanks,96,4,6,2,4,2.083333,-3.125000,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,other_month_last,all,96,6,3,6,3,-3.125000,-9.375000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,other_month_last,target,96,22,13,16,7,-9.375000,-18.750000,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,886,other_month_last,flanks,96,6,5,5,4,-1.041667,-7.291667,5.208333,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,1.7b,on,886,0.6b,all,768,0,17,0,17,2.213542,1.302083,3.255208,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,1886,all,all,768,0,8,0,8,1.041667,0.390625,1.822917,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,1886,all,target,768,0,119,0,119,15.494792,12.890625,18.359375,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,1886,all,flanks,768,0,21,0,21,2.734375,1.692708,3.906250,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,off,1886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,1886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,1.7b,off,1886,0.6b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,on,1886,all,all,384,4,4,4,4,0.000000,-1.562500,1.562500,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,all,target,384,52,67,35,50,3.906250,-0.781250,8.593750,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,all,flanks,384,9,12,9,12,0.781250,-1.562500,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,december_last,all,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,december_last,target,96,13,11,12,10,-2.083333,-11.458333,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,december_last,flanks,96,0,3,0,3,3.125000,0.000000,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,january_first,all,96,2,1,2,1,-1.041667,-5.208333,2.083333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,january_first,target,96,11,23,8,20,12.500000,2.083333,22.916667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,january_first,flanks,96,3,3,3,3,0.000000,-5.208333,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,other_month_first,all,96,2,1,2,1,-1.041667,-5.208333,2.083333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,other_month_first,target,96,16,16,10,10,0.000000,-9.375000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,other_month_first,flanks,96,3,2,3,2,-1.041667,-5.208333,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,other_month_last,all,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,other_month_last,target,96,12,17,5,10,5.208333,-2.083333,13.541667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,1886,other_month_last,flanks,96,3,4,3,4,1.041667,-4.166667,6.250000,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,1.7b,on,1886,0.6b,all,768,0,8,0,8,1.041667,0.390625,1.822917,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,2886,all,all,768,0,8,0,8,1.041667,0.390625,1.822917,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,2886,all,target,768,0,122,0,122,15.885417,13.281250,18.619792,"20,000 stratified pair bootstrap draws"
+thinking on minus off,1.7b,on,2886,all,flanks,768,0,27,0,27,3.515625,2.213542,4.817708,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,off,2886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,off,2886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,1.7b,off,2886,0.6b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,1.7b,on,2886,all,all,384,5,3,5,3,-0.520833,-2.083333,0.781250,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,all,target,384,50,72,35,57,5.729167,1.041667,10.416667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,all,flanks,384,15,12,14,11,-0.781250,-3.385417,1.822917,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,december_last,all,96,2,1,2,1,-1.041667,-5.208333,2.083333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,december_last,target,96,11,16,5,10,5.208333,-2.083333,13.541667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,december_last,flanks,96,6,1,6,1,-5.208333,-10.416667,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,january_first,all,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,january_first,target,96,8,23,6,21,15.625000,5.208333,26.041667,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,january_first,flanks,96,2,2,1,1,0.000000,-3.125000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,other_month_first,all,96,1,1,1,1,0.000000,-3.125000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,other_month_first,target,96,14,18,10,14,4.166667,-5.208333,14.583333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,other_month_first,flanks,96,3,6,3,6,3.125000,-3.125000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,other_month_last,all,96,2,0,2,0,-2.083333,-5.208333,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,other_month_last,target,96,17,15,14,12,-2.083333,-12.500000,8.333333,"20,000 stratified pair bootstrap draws"
+calendar minus within,1.7b,on,2886,other_month_last,flanks,96,4,3,4,3,-1.041667,-6.250000,4.166667,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,1.7b,on,2886,0.6b,all,768,0,8,0,8,1.041667,0.390625,1.822917,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,886,all,all,768,0,547,0,547,71.223958,67.578125,74.739583,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,886,all,target,768,0,662,0,662,86.197917,83.463542,88.671875,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,886,all,flanks,768,0,608,0,608,79.166667,75.911458,82.161458,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,off,886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,4b,off,886,1.7b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,on,886,all,all,384,276,271,63,58,-1.302083,-7.031250,4.427083,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,all,target,384,334,328,43,37,-1.562500,-6.250000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,all,flanks,384,304,304,52,52,0.000000,-5.208333,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,december_last,all,96,73,70,16,13,-3.125000,-14.583333,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,december_last,target,96,86,82,11,7,-4.166667,-12.500000,4.166667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,december_last,flanks,96,79,79,11,11,0.000000,-9.375000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,january_first,all,96,67,63,20,16,-4.166667,-16.666667,8.333333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,january_first,target,96,82,82,10,10,0.000000,-9.375000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,january_first,flanks,96,72,69,21,18,-3.125000,-15.625000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,other_month_first,all,96,68,65,18,15,-3.125000,-14.583333,8.333333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,other_month_first,target,96,86,82,14,10,-4.166667,-14.583333,6.250000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,other_month_first,flanks,96,74,76,13,15,2.083333,-8.333333,12.500000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,other_month_last,all,96,68,73,9,14,5.208333,-4.166667,14.583333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,other_month_last,target,96,80,82,8,10,2.083333,-6.250000,10.416667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,886,other_month_last,flanks,96,79,80,7,8,1.041667,-6.250000,9.375000,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,4b,on,886,1.7b,all,768,17,547,4,534,69.010417,65.234375,72.656250,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,1886,all,all,768,0,544,0,544,70.833333,67.187500,74.479167,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,1886,all,target,768,0,651,0,651,84.765625,82.031250,87.369792,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,1886,all,flanks,768,0,616,0,616,80.208333,76.953125,83.333333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,off,1886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,1886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,4b,off,1886,1.7b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,on,1886,all,all,384,268,276,51,59,2.083333,-3.125000,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,all,target,384,329,322,47,40,-1.822917,-6.510417,2.864583,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,all,flanks,384,299,317,35,53,4.687500,0.000000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,december_last,all,96,67,70,13,16,3.125000,-8.333333,13.541667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,december_last,target,96,79,79,12,12,0.000000,-10.416667,10.416667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,december_last,flanks,96,78,84,7,13,6.250000,-3.125000,15.625000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,january_first,all,96,65,69,12,16,4.166667,-6.250000,14.583333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,january_first,target,96,84,76,15,7,-8.333333,-17.708333,1.041667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,january_first,flanks,96,71,81,9,19,10.416667,0.000000,20.833333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,other_month_first,all,96,63,69,12,18,6.250000,-5.208333,16.666667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,other_month_first,target,96,80,85,10,15,5.208333,-5.208333,15.625000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,other_month_first,flanks,96,73,76,10,13,3.125000,-6.250000,12.500000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,other_month_last,all,96,73,68,14,9,-5.208333,-14.583333,4.166667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,other_month_last,target,96,86,82,10,6,-4.166667,-12.500000,4.166667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,1886,other_month_last,flanks,96,77,76,9,8,-1.041667,-9.375000,7.291667,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,4b,on,1886,1.7b,all,768,8,544,2,538,69.791667,66.015625,73.437500,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,2886,all,all,768,0,522,0,522,67.968750,64.322917,71.614583,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,2886,all,target,768,0,655,0,655,85.286458,82.552083,87.890625,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,2886,all,flanks,768,0,588,0,588,76.562500,73.177083,79.817708,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,off,2886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,all,target,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,off,2886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,4b,off,2886,1.7b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,4b,on,2886,all,all,384,260,262,62,64,0.520833,-5.208333,6.250000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,all,target,384,335,320,51,36,-3.906250,-8.593750,0.781250,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,all,flanks,384,288,300,49,61,3.125000,-2.343750,8.593750,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,december_last,all,96,62,61,17,16,-1.041667,-12.500000,10.416667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,december_last,target,96,81,76,15,10,-5.208333,-15.625000,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,december_last,flanks,96,71,75,12,16,4.166667,-7.291667,15.625000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,january_first,all,96,66,69,13,16,3.125000,-8.333333,13.541667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,january_first,target,96,89,81,14,6,-8.333333,-17.708333,1.041667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,january_first,flanks,96,71,76,12,17,5.208333,-5.208333,15.625000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,other_month_first,all,96,66,64,16,14,-2.083333,-13.541667,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,other_month_first,target,96,84,82,12,10,-2.083333,-11.458333,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,other_month_first,flanks,96,72,73,13,14,1.041667,-9.375000,11.458333,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,other_month_last,all,96,66,68,16,18,2.083333,-9.375000,13.541667,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,other_month_last,target,96,81,81,10,10,0.000000,-9.375000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,4b,on,2886,other_month_last,flanks,96,74,76,12,14,2.083333,-8.333333,12.500000,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,4b,on,2886,1.7b,all,768,8,522,1,515,66.927083,63.281250,70.572917,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,mean of three,all,all,2304,0,1613,0,1613,70.008681,67.144097,72.829861,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,mean of three,all,target,2304,0,1968,0,1968,85.416667,83.506944,87.239583,"20,000 stratified pair bootstrap draws"
+thinking on minus off,4b,on,mean of three,all,flanks,2304,0,1812,0,1812,78.645833,76.128472,81.076389,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,886,all,all,768,0,713,0,713,92.838542,90.755208,94.661458,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,886,all,target,768,2,745,0,743,96.744792,95.442708,97.916667,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,886,all,flanks,768,0,731,0,731,95.182292,93.489583,96.744792,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,all,target,384,1,1,1,1,0.000000,-0.781250,0.781250,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,december_last,target,96,1,0,1,0,-1.041667,-3.125000,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,january_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,other_month_first,target,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,8b,off,886,4b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,on,886,all,all,384,353,360,18,25,1.822917,-1.562500,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,all,target,384,369,376,8,15,1.822917,-0.520833,4.427083,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,all,flanks,384,363,368,11,16,1.302083,-1.302083,3.906250,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,december_last,all,96,88,89,7,8,1.041667,-6.250000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,december_last,target,96,93,93,3,3,0.000000,-5.208333,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,december_last,flanks,96,90,92,4,6,2.083333,-4.166667,8.333333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,january_first,all,96,91,93,2,4,2.083333,-3.125000,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,january_first,target,96,92,96,0,4,4.166667,1.041667,8.333333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,january_first,flanks,96,94,93,2,1,-1.041667,-5.208333,2.083333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,other_month_first,all,96,88,88,6,6,0.000000,-7.291667,7.291667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,other_month_first,target,96,94,94,2,2,0.000000,-4.166667,4.166667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,other_month_first,flanks,96,89,90,5,6,1.041667,-5.208333,8.333333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,other_month_last,all,96,86,90,3,7,4.166667,-2.083333,10.416667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,other_month_last,target,96,90,93,3,6,3.125000,-3.125000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,886,other_month_last,flanks,96,90,93,0,3,3.125000,0.000000,7.291667,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,8b,on,886,4b,all,768,547,713,37,203,21.614583,17.708333,25.651042,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,1886,all,all,768,0,708,0,708,92.187500,90.104167,94.140625,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,1886,all,target,768,1,748,0,747,97.265625,96.093750,98.307292,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,1886,all,flanks,768,0,727,0,727,94.661458,92.968750,96.223958,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,1886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,all,target,384,0,1,0,1,0.260417,0.000000,0.781250,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,1886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,december_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,january_first,target,96,0,1,0,1,1.041667,0.000000,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,1886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,1886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,8b,off,1886,4b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,on,1886,all,all,384,348,360,19,31,3.125000,-0.260417,6.770833,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,all,target,384,372,376,8,12,1.041667,-1.302083,3.385417,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,all,flanks,384,359,368,15,24,2.343750,-0.781250,5.468750,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,december_last,all,96,84,91,4,11,7.291667,0.000000,15.625000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,december_last,target,96,94,93,3,2,-1.041667,-5.208333,3.125000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,december_last,flanks,96,86,94,2,10,8.333333,2.083333,15.625000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,january_first,all,96,91,90,5,4,-1.041667,-7.291667,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,january_first,target,96,93,93,3,3,0.000000,-5.208333,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,january_first,flanks,96,93,93,3,3,0.000000,-5.208333,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,other_month_first,all,96,88,87,7,6,-1.041667,-8.333333,6.250000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,other_month_first,target,96,94,94,2,2,0.000000,-4.166667,4.166667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,other_month_first,flanks,96,90,89,6,5,-1.041667,-8.333333,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,other_month_last,all,96,85,92,3,10,7.291667,0.000000,14.583333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,other_month_last,target,96,91,96,0,5,5.208333,1.041667,10.416667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,1886,other_month_last,flanks,96,90,92,4,6,2.083333,-4.166667,8.333333,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,8b,on,1886,4b,all,768,544,708,36,200,21.354167,17.447917,25.260417,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,2886,all,all,768,0,702,0,702,91.406250,89.322917,93.359375,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,2886,all,target,768,3,739,0,736,95.833333,94.401042,97.135417,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,2886,all,flanks,768,0,726,0,726,94.531250,92.708333,96.223958,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,2886,all,all,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,all,target,384,1,2,1,2,0.260417,-0.520833,1.041667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,2886,all,flanks,384,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,december_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,december_last,target,96,1,0,1,0,-1.041667,-3.125000,0.000000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,2886,december_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,january_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,january_first,target,96,0,2,0,2,2.083333,0.000000,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,off,2886,january_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,other_month_first,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,other_month_first,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,other_month_first,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,other_month_last,all,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,other_month_last,target,96,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,off,2886,other_month_last,flanks,96,0,0,0,0,0.000000,,,no observed discordances
+larger minus next smaller checkpoint,8b,off,2886,4b,all,768,0,0,0,0,0.000000,,,no observed discordances
+calendar minus within,8b,on,2886,all,all,384,347,355,25,33,2.083333,-1.822917,5.989583,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,all,target,384,367,372,12,17,1.302083,-1.302083,4.166667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,all,flanks,384,361,365,15,19,1.041667,-1.822917,3.906250,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,december_last,all,96,85,85,10,10,0.000000,-9.375000,9.375000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,december_last,target,96,93,88,8,3,-5.208333,-11.458333,1.041667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,december_last,flanks,96,88,93,2,7,5.208333,-1.041667,11.458333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,january_first,all,96,89,88,7,6,-1.041667,-8.333333,6.250000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,january_first,target,96,95,93,3,1,-2.083333,-6.250000,2.083333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,january_first,flanks,96,90,90,5,5,0.000000,-6.250000,6.250000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,other_month_first,all,96,86,89,5,8,3.125000,-4.166667,10.416667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,other_month_first,target,96,90,96,0,6,6.250000,2.083333,11.458333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,other_month_first,flanks,96,90,89,5,4,-1.041667,-7.291667,5.208333,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,other_month_last,all,96,87,93,3,9,6.250000,0.000000,13.541667,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,other_month_last,target,96,89,95,1,7,6.250000,1.041667,12.500000,"20,000 stratified pair bootstrap draws"
+calendar minus within,8b,on,2886,other_month_last,flanks,96,93,93,3,3,0.000000,-5.208333,5.208333,"20,000 stratified pair bootstrap draws"
+larger minus next smaller checkpoint,8b,on,2886,4b,all,768,522,702,43,223,23.437500,19.401042,27.473958,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,mean of three,all,all,2304,0,2123,0,2123,92.144097,90.625000,93.532986,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,mean of three,all,target,2304,6,2232,0,2226,96.614583,95.789931,97.395833,"20,000 stratified pair bootstrap draws"
+thinking on minus off,8b,on,mean of three,all,flanks,2304,0,2184,0,2184,94.791667,93.489583,95.963542,"20,000 stratified pair bootstrap draws"

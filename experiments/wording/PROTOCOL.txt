@@ -1,0 +1,54 @@
+Fresh local wording crossover — frozen protocol, December 6, 2026
+
+Question. With the rest of a reported-preference task held fixed, does
+changing how a cutoff clause is attached change a thinking-enabled model's
+ability to apply both inclusive and exclusive instructions on the cutoff day?
+The earlier two wording families differed in several parts of the prompt.
+This is a new paired test of two specific expressions; it does not decompose
+the causes of that earlier between-history contrast.
+
+Fixture. Each of 96 new histories appears under both local expressions:
+  Use [updated] answers starting [start]. The cutoff is [date], including that date.
+  Use [updated] answers starting [start]. The cutoff is [date]. The exception includes that date.
+The exclusive versions replace including/includes with excluding/excludes.
+Only the characters after the common cutoff date differ between expressions.
+Hold the standing note, person, dates, preferences, question and answer
+instruction constant within each matched comparison. Within each expression,
+cross meaning (inclusive or exclusive), query day (before, on, after, one
+day apart), and order (chronological or reversed). Thus each history supplies
+12 prompts per expression, 24 total. The 96 names are held out from all
+prior overnight fixtures, and the standing/start/cutoff date triples are new.
+Keep 32 histories each at ordinary dates, non-year month boundaries and year
+boundaries. Within each stratum cross date format (ISO/named), standing label
+(Short/Detailed), and background text (two original standing note/question
+pairs), giving four histories per cell. Boundary cells have equal numbers of
+first-day and last-day cutoffs. Within a history, randomly permute the 12
+meaning/day/order combinations. Present each expression pair in the same
+16-prompt batch, with either expression first equally often within a history.
+This batch layout concerns independent requests, not turns in a conversation.
+
+Inference. Qwen3-4B is primary; Qwen3-8B is a replication. Use the same pinned
+checkpoints, native thinking enabled, direct-word instruction, strict grader
+and FP16 runner as the original study. Base decoding seeds are 886, 1886 and
+2886, with the original zero-based fixture batch offset added to each seed.
+No temperature or budget sweep: temperature 0.6, top-p .95, top-k 20, min-p 0,
+1,536 new tokens maximum, batch size 16. Total: 96 x 24 x 2 x 3 = 13,824.
+Resume preempted or failed jobs from the original frozen batches; do not
+select conditions, prompts or seeds based on outcomes.
+
+Analysis. For each model, expression, history and seed, the primary binary
+outcome requires correct responses to all four cutoff-day prompts (both
+meanings x both orders). Primary contrast in percentage points is attached
+minus separate sentence, averaged over the three prespecified seeds and all
+96 histories. Report expression-specific rates and a paired 95% percentile
+interval on the difference. With RNG seed 886 and 20,000 bootstrap replicates,
+resample histories with replacement within each of the three date strata,
+preserving paired expressions, all prompts and all seeds. Report Qwen3-8B
+separately with the same method; do not pool models or treat the three seeds
+as independent histories. Secondary descriptions include the 8/8 flanks and
+12/12 full-history outcomes per expression, per-seed counts, and error/format/
+truncation counts, including breakdowns by cutoff meaning. Both programs
+use the same two answer labels. Count malformed and truncated responses as
+errors, and verify from the raw completions. A difference concerns only this
+clause rewrite and these contexts; a near-zero estimate and a wide interval
+are different conclusions.

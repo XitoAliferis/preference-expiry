@@ -1,0 +1,25 @@
+{
+  "batch_size": 16,
+  "cap": 1536,
+  "completions": 13824,
+  "files": {
+    "PROTOCOL.txt": "2be1dcf7d5dc1c6b900ba92071d1c3d2c87812b6c51e208cb0052a0f1161fe97",
+    "fixtures/wording.jsonl": "817e817266a25178cfefdc2ffa27049e52296e5b7f233b5388d19dc015e6ad9b",
+    "generate.py": "37c6d208e2ea323f04cd8f76e2ed7a576cb15014022b9efe34f032944faa20f9"
+  },
+  "fixture_seed": 88620261206,
+  "histories": 96,
+  "mode": "on",
+  "models": [
+    "4b",
+    "8b"
+  ],
+  "original_generator_sha256": "ccdcf675b4d2ad17a715c686284d4ddb9e477db5bc805c49084c25dfcfa930e7",
+  "original_runner_sha256": "1b5127b98ba0b967b5f383d04472d3fe95b54f6b121c0d63145060a7c46e2434",
+  "prompts": 2304,
+  "seeds": [
+    886,
+    1886,
+    2886
+  ]
+}

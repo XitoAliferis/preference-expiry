@@ -1,0 +1,58 @@
+CS 886 — December 5 overnight evaluation
+
+The planned target is 329,088 model completions. The experimental unit is
+a history. For comparisons of ordinary dates with calendar boundaries the
+resampling unit is the matched pair of histories, which keeps both date
+placements together. Repeated decoding seeds reuse the same histories.
+
+Frozen conditions
+
+• Qwen3-0.6B, 1.7B, 4B, 8B at the project revisions in testing/checkpoints.py.
+• Native thinking enabled and disabled, original direct-word prompt and
+  strict grader. Batch size 16, FP16, temperature 0.6, top-p 0.95, top-k
+  20, min-p 0. The maximum number of new tokens is 1,536.
+• Base decoding seeds 886, 1886 and 2886. Each batch uses the base seed
+  plus its absolute starting offset in the frozen fixture. Per-batch outputs
+  are atomically saved. Paired modes are assigned within the same job.
+• The cap comparison uses all 192 prompts of the original 32-history
+  calendar fixture, the original two seeds (886, 1886), RTX 6000 Ada, and
+  a 4,096-token ceiling. The archived lower-cap completions supply the
+  reference for the pairwise comparison.
+
+Suites
+
+The main suite has 384 matched pairs of ordinary and rollover histories.
+The four rollover strata have 96 pairs apiece. Each history crosses two
+expiries, three queries, and two note orders. The query positions satisfy
+start ≤ Q1 < E1 < Q2 < E2 < Q3. A duration-only policy cannot switch across
+Q1 and Q3 at fixed E1 or E2. An expiry-blind policy cannot switch across
+E1 and E2 at Q2. Q1 and Q3 test correct invariance to the expiry edit.
+
+The component suite has 128 month-only and 128 year-only expiry pairs under
+the same 12-prompt design. The inclusion suite crosses inclusive/exclusive
+wording with three query days and both orders in 96 histories (32 ordinary,
+32 non-year month boundary, 32 year boundary). The status control adds an
+explicit status statement to 256 Q2 prompts from 64 preselected histories.
+These controls are run at all sizes, modes, and seeds.
+
+The CPU fixture generator audits gold labels, wording edits, order, paired
+placements, balance and behavior of shortcut policies. plan.jsonl and
+freeze.json define the complete planned inventory and checksums. Bundles
+are nested by tier and may run out of sequence when a GPU becomes available.
+The tiers add 156,288, 99,072 and 73,728 completions respectively.
+
+Scoring and reporting
+
+Count malformed, missing and truncated answers as errors for the primary
+prompt and joint history outcomes. Report per-seed and seed-averaged results,
+with the all-seed conjunction as a separate measure. In main/component,
+report the Q2 switch and Q1/Q3 invariance as well as the full-history score.
+Report phase and failure categories, and compare inclusion-wording responses,
+matched status-control responses, and the two caps using the same history.
+Record hardware in manifests. The comparison concerns each tested native
+inference configuration under its cap. The observable response is the named
+preference in these English prompts.
+
+Operational checkpoints use queue status, coverage, device and timing only.
+No fixture or condition is selected in response to model accuracy. The
+scheduled deadline is Sunday December 6, 2026 at 12 noon America/Toronto.

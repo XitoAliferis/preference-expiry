@@ -1,0 +1,24 @@
+{
+  "completions": 13824,
+  "histories": 96,
+  "fixture_rows": 2304,
+  "files": {
+    "plan.jsonl": "d85c91cc57baefb17834739ec397fe457ff4b02f77c0045528c967f18dc90c0f",
+    "PROTOCOL.txt": "2be1dcf7d5dc1c6b900ba92071d1c3d2c87812b6c51e208cb0052a0f1161fe97",
+    "generate.py": "37c6d208e2ea323f04cd8f76e2ed7a576cb15014022b9efe34f032944faa20f9",
+    "freeze.json": "8d0b231e803e88a966cccf86179937c96f21b0a5bcb25e0ddfd8b4a177e5433d",
+    "fixtures/wording.jsonl": "817e817266a25178cfefdc2ffa27049e52296e5b7f233b5388d19dc015e6ad9b",
+    "run.sbatch": "1995f405d8a19d29c8aa6c0df0f937aef39ddfec1228bafb264ccbd92d29c1d9",
+    "dispatch.py": "05e94de50411b91261c551dd6aa9a7c7d4ddb98c361109fd80c89a2d7aa67e4b",
+    "lock_run.py": "853628ae2aa2c9a2c4b13672da79a3bf105442c85a3e328938ebc1ed2cf4933e"
+  },
+  "runtime_files": {
+    "infer.py": "1b5127b98ba0b967b5f383d04472d3fe95b54f6b121c0d63145060a7c46e2434",
+    "checkpoints.py": "19bd307e2bd426365809bf2f873546b248ef9c3e5ed25c4a9ba5c35f88dc1b08",
+    "grade.py": "1390a3c69c245130c4fb0a918c8fd2d91d557d605fb4f22615bc22f5cd5a18c8",
+    "protocols.py": "accd951a801206125c3023c59fb8a16a39afd57da4633131993f15e0f069cc30",
+    "run_protocol.py": "9b56aa308c1af1ccf02abcbada65b6d2bc0cf42abde303e76452f890b4cd1c2b",
+    "requirements-gpu.txt": "2779ac601dc36d379679fe6ba7b13c419cc84a89c0fd97a284f5a455efd5a815",
+    "job_env.sh": "4a6e2b3ad3a42a92eb936b6e747b2b218d6f01d80bb37455dfd02defc4443e60"
+  }
+}

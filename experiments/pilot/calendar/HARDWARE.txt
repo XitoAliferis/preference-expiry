@@ -1,0 +1,10 @@
+Replication hardware
+
+Before examining accuracy on the calendar-boundary runs, we chose to match
+GPU type for the reported four conditions. The first 1.7B thinking run started
+on an RTX 6000 Ada. The first 4B thinking attempt on another GPU type had not
+completed a batch after seven minutes and was restarted for throughput. We
+retained the planned checkpoints, seeds, prompts, settings and batch order.
+We requested the same Ada GPU class for the restarted 4B thinking conditions
+and for all the reported non-thinking conditions. Completed non-thinking
+runs on other hardware are kept separately for transparency.

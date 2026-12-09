@@ -1,0 +1,26 @@
+Wording endpoint at 4,096 tokens (sensitivity analysis, fixed before this rerun)
+
+Rerun all 768 cutoff-day items in the frozen wording fixture with Qwen3-8B,
+native thinking enabled, seeds 886, 1886, 2886. This gives 2,304 scored
+generations (96 histories, two clause forms, two meanings, two note orders per
+seed). The fixture, model revision, generation settings, and original 16-lane
+batch arrangement are fixed. The seed is the base seed plus the start offset
+in the unfiltered 2,304-row fixture. Keep all original batch neighbors in
+their original positions. Off-day neighbors do not contribute observations
+and stop after at most 1,536 steps. Compare each scored response with its own
+archived 1,536-token response and report how many complete strings or truncated
+prefixes match. Match each shard's GPU model string and pinned environment.
+
+Primary descriptive contrast at 4,096: among the 96 histories, the difference
+between attached and separate in the fraction with all four cutoff-day
+answers correct, averaging the three seed-specific fractions. Compare this
+gap with the 1,536 gap on the exact same histories. Compute both 95% intervals
+from 20,000 seeded percentile bootstrap replicates, sampling 32 histories
+with replacement within each of ordinary/month/year strata, keeping both
+conditions, all seeds, both meanings and both note orders together. Use
+Python's random.Random(886) and linear interpolation of sorted replicates.
+Secondary diagnostics: each form's valid/correct/truncated counts and transitions
+for the old cap's truncated outputs. Report disagreement of uncapped-prefix
+replays rather than silently replacing them. Limits are conditional on these
+three seeds, this model and the two tested rewrites. Include every frozen
+target, independent of its previous or new outcome.

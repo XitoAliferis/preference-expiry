@@ -1,0 +1,32 @@
+{
+  "protocol": "word_thinking",
+  "settings": {
+    "name": "word_thinking",
+    "layout": "no_list",
+    "answer_type": "word",
+    "method": "generate",
+    "sample": true,
+    "thinking": true,
+    "max_new_tokens": 1536
+  },
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0
+  },
+  "dataset_sha256": "19b22bb27dcf5d9087a12fdf72c62d48d2975619d513ac3805d19fd085174cde",
+  "model_id": "Qwen/Qwen3-1.7B",
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "experiment_sha256": {
+    "run_protocol.py": "8dd10860aa56482f24e186a9f13ace3af39a9ade51348da960f57adb9dcdf453",
+    "protocols.py": "51b629c63b1ec90e24c10741205d5d9a5b5a33bfc80987f4cbbd9f285883fa8a",
+    "grade.py": "47be078957eb7a85cd52036fe2600aef1deee46473c1c5ee7b49958c67929c2b"
+  },
+  "seed": 886,
+  "batch_size": 16,
+  "dtype": "torch.float16",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.23.0",
+  "expected_rows": 1300
+}

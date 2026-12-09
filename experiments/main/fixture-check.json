@@ -1,0 +1,124 @@
+{
+  "fixture_seed": 88620261205,
+  "suites": {
+    "component": {
+      "histories": 256,
+      "rows": 3072,
+      "sha256": "2606b8fcca7a8e0568a973fe8026ee4a4a06804b8d4fba91ab8901fd7a57245b",
+      "shortcut_joint_passes": {
+        "month": {
+          "adjacent_day": 0,
+          "always_exclusive": 128,
+          "always_inclusive": 128,
+          "day_number": 0,
+          "fixed_30_days": 0,
+          "full_semantic": 128,
+          "histories": 128,
+          "ignore_month": 0,
+          "ignore_year": 128,
+          "latest": 0,
+          "standing": 0
+        },
+        "year": {
+          "adjacent_day": 0,
+          "always_exclusive": 128,
+          "always_inclusive": 128,
+          "day_number": 0,
+          "fixed_30_days": 0,
+          "full_semantic": 128,
+          "histories": 128,
+          "ignore_month": 128,
+          "ignore_year": 0,
+          "latest": 0,
+          "standing": 0
+        }
+      }
+    },
+    "inclusion": {
+      "histories": 96,
+      "rows": 1152,
+      "sha256": "2c3a027c9387e31e5ecdbb0bb38fba97e950774799f53f4865c763e4de6efce9",
+      "shortcut_joint_passes": {
+        "inclusion": {
+          "adjacent_day": 0,
+          "always_exclusive": 0,
+          "always_inclusive": 0,
+          "day_number": 0,
+          "fixed_30_days": 0,
+          "full_semantic": 96,
+          "histories": 96,
+          "ignore_month": 0,
+          "ignore_year": 0,
+          "latest": 0,
+          "standing": 0
+        }
+      }
+    },
+    "main": {
+      "histories": 768,
+      "rows": 9216,
+      "sha256": "b788ad7d78aee96110c1fbc397c054eb9c411d66c6c6c9f330827a49b78ccc40",
+      "shortcut_joint_passes": {
+        "calendar": {
+          "adjacent_day": 0,
+          "always_exclusive": 384,
+          "always_inclusive": 384,
+          "day_number": 0,
+          "fixed_30_days": 0,
+          "full_semantic": 384,
+          "histories": 384,
+          "ignore_month": 192,
+          "ignore_year": 192,
+          "latest": 0,
+          "standing": 0
+        },
+        "within": {
+          "adjacent_day": 0,
+          "always_exclusive": 384,
+          "always_inclusive": 384,
+          "day_number": 384,
+          "fixed_30_days": 0,
+          "full_semantic": 384,
+          "histories": 384,
+          "ignore_month": 384,
+          "ignore_year": 384,
+          "latest": 0,
+          "standing": 0
+        }
+      }
+    },
+    "status": {
+      "histories": 64,
+      "rows": 256,
+      "sha256": "9f461d3eadb397f855a74151d42d85be0982216b1cdd63d1b07472b22d56e2a8",
+      "shortcut_joint_passes": {
+        "calendar": {
+          "adjacent_day": 0,
+          "always_exclusive": 32,
+          "always_inclusive": 32,
+          "day_number": 0,
+          "fixed_30_days": 0,
+          "full_semantic": 32,
+          "histories": 32,
+          "ignore_month": 16,
+          "ignore_year": 16,
+          "latest": 0,
+          "standing": 0
+        },
+        "within": {
+          "adjacent_day": 0,
+          "always_exclusive": 32,
+          "always_inclusive": 32,
+          "day_number": 32,
+          "fixed_30_days": 0,
+          "full_semantic": 32,
+          "histories": 32,
+          "ignore_month": 32,
+          "ignore_year": 32,
+          "latest": 0,
+          "standing": 0
+        }
+      }
+    }
+  }
+}

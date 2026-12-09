@@ -1,0 +1,9 @@
+The adjacent-date histories permit a wraparound rule that reads only day
+numbers. To distinguish sensitivity to higher date components, we add a
+separate targeted set of 16 histories, fixed before inspecting any model
+accuracy on the new fixtures. The question and all other text remain fixed
+while the written expiry month alone (eight histories) or year alone (eight)
+changes. We score the two expiry versions under both note orders, asking
+whether all four answers are correct per history. Both modes of Qwen3-4B
+use the original shared sampler and first base seed 886. We report each
+group separately regardless of its observed accuracy.

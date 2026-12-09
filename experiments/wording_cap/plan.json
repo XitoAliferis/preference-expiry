@@ -1,0 +1,1010 @@
+[
+  {
+    "seed": 886,
+    "start": 0,
+    "end": 96,
+    "manifest_sha256": "0db5630f7e1deec56883aa54387c8ff44989f059c6d52b8de75491d3d4d25a05",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA H200 NVL",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 96,
+    "end": 192,
+    "manifest_sha256": "023fde450c6131c08986b58236f7ab7d951f6480cbe0e053a9f6e1706916f5b5",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA H200 NVL",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 192,
+    "end": 288,
+    "manifest_sha256": "a569eb1346a332de5e535d19d54f10aa8b3bd4f98155ac0714717151a9d70a6c",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA H200 NVL",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 288,
+    "end": 384,
+    "manifest_sha256": "b1a979eff86d54a426c9a782b2939abc9816ef83259829e0bedfd647cf0beba6",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 384,
+    "end": 480,
+    "manifest_sha256": "204614d006a27b4019c8907a72442808c7477d794aa6424bd7125b17e18c4970",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 480,
+    "end": 576,
+    "manifest_sha256": "28abf0671a0fb6f85c463eff47676538ed3a7a65f4e8936a690a9fe67a15dd37",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 576,
+    "end": 672,
+    "manifest_sha256": "c73a8798587a1db27081f11e3fe62d91b18624176c3ca9d52f54a973902eb26f",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 672,
+    "end": 768,
+    "manifest_sha256": "2241c036617b7797a174ce77bf45bfdef91ab275ef1428532da33c87f96d3727",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 768,
+    "end": 864,
+    "manifest_sha256": "fbff8f7e4a76aef2274e57ea9dbfbeb72bb886ba23c5cda6b721855400362e07",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 864,
+    "end": 960,
+    "manifest_sha256": "cd5fb36e7b1217abdc687cf72beb45eb803e3904f76ec4bf52289592a109ce9e",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 960,
+    "end": 1056,
+    "manifest_sha256": "eb8b1a0d153c942c2f08715ac596264078fafc888764580f715249b9da0c7829",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1056,
+    "end": 1152,
+    "manifest_sha256": "2898e0de9782ee9b3a2a738d7c6bf39a93ffe28bf35c062bb176bc889a249b8c",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1152,
+    "end": 1248,
+    "manifest_sha256": "31a13bb40625d213efdfb6df5acc79855a2db3e723622e2c5fdbcb10d6aae70c",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1248,
+    "end": 1344,
+    "manifest_sha256": "dc8835308843aa8eef9dd50438b0b6aba67877add591dc19a5bb1684ffd0e24d",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1344,
+    "end": 1440,
+    "manifest_sha256": "06befad7cbb21e1731e090fb11413fead8637ca0646a8cf794df063452c40b62",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1440,
+    "end": 1536,
+    "manifest_sha256": "ccedfea896b7674894f704774b5bad8c5160d677a68d46eed9f6f9ee5a72a12d",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1536,
+    "end": 1632,
+    "manifest_sha256": "34e8fd811250cb69be57561407c906f3694309cde92d274ab8e76c24edbbad0b",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1632,
+    "end": 1728,
+    "manifest_sha256": "d01d8751fdcf0a244c1d468ffe4f998048201232e544cb6e1bbf3a2527b2b345",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1728,
+    "end": 1824,
+    "manifest_sha256": "773b6fd99f678df55485b4457aa4715a57b53c4fe216534078c85ef0e3419e6c",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1824,
+    "end": 1920,
+    "manifest_sha256": "dc09e162ec1c4e8c2debd62815eb49ba79210f60a99cee689409568d1225f035",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 1920,
+    "end": 2016,
+    "manifest_sha256": "d829d1218c597683bc9ececc8dbb4e81b52133118bc6aec1dedfa4537d7b832a",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 2016,
+    "end": 2112,
+    "manifest_sha256": "094a245f750768c8a2075ec4a849e1e79729a2da9ed6de8761a19677f012cd7a",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 2112,
+    "end": 2208,
+    "manifest_sha256": "4d29056ffcb58fc620a9aa15080edf42e18bf93b6b11d9875d251d0125248412",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 886,
+    "start": 2208,
+    "end": 2304,
+    "manifest_sha256": "53fc26bed451dff5ce97670cb9219e7ba56465ce663215d3b36046ccdde11530",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 0,
+    "end": 96,
+    "manifest_sha256": "99ae8158db457f6ffa1974af414ee57697dc7de358a97fabc92f86e9a8180404",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 96,
+    "end": 192,
+    "manifest_sha256": "571488de9d9597ee4c7820bb59275d34cbcf9f6d6a04fee7092529fb94991863",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 192,
+    "end": 288,
+    "manifest_sha256": "78c414bb533632bcf99412bc0a87949bcad54f29a93321570c57f9143e4558c9",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 288,
+    "end": 384,
+    "manifest_sha256": "59983955e01b06ba6017ba936049a9ee2e0d076bc0274fd140214b4415349b40",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 384,
+    "end": 480,
+    "manifest_sha256": "0a369c2c576a8547654cbab88cb76397f87100150aa96911e01f61ca2a1080f7",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 480,
+    "end": 576,
+    "manifest_sha256": "a90b371facfc5b88e03731504cb9663eb34773dd81339705ba8f5d6647eca131",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 576,
+    "end": 672,
+    "manifest_sha256": "06537377e17238563d7abb76ad728292db91d005f7cb48ed7a71e7c03c013a44",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 672,
+    "end": 768,
+    "manifest_sha256": "3ac5ab1cbc003625b4115f72ab04e774c016ab0206d41648ce0901dc4325d4b6",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 768,
+    "end": 864,
+    "manifest_sha256": "18527aa79c337b3d52a017840f6e8f00bf9bfd9437cc16e71f1b0093c60dfff3",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 864,
+    "end": 960,
+    "manifest_sha256": "266fe46a67a2914ecbeb5691bff0ff0cf071fff8cf81240ba278c792263c9b20",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 960,
+    "end": 1056,
+    "manifest_sha256": "a1d75fb833fb45b8be5eeca732a7d88a044e212ff57c6075fc621deeda61306f",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1056,
+    "end": 1152,
+    "manifest_sha256": "c869bcb46083b35c31fb0863ac188b6f6e14ce5cd06c5ad514e04711dd9761ae",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1152,
+    "end": 1248,
+    "manifest_sha256": "cd1934bae4cb5a5c52b886d1bd4d22d20c40fc502c91301eca217b19afd5cd09",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1248,
+    "end": 1344,
+    "manifest_sha256": "a92754121380cdf26abc99dd8cb28cde0378727eaaf3c0c24f634fd0d303569f",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1344,
+    "end": 1440,
+    "manifest_sha256": "9170cd7ac938ca93d956a3ceca1a7eb949ea99b796c7c4bf56c106710463f124",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1440,
+    "end": 1536,
+    "manifest_sha256": "3b77fbf5ab066f16c0a5caf66b7152cde143ae67adbe38e0c1ccb20c2b6ec45e",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1536,
+    "end": 1632,
+    "manifest_sha256": "5e8c415dfc333621327ee0152b31924f932be49ba6c2d42d39d2126b402ea865",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1632,
+    "end": 1728,
+    "manifest_sha256": "7e5396c3aa1b3b685c7e49a04e8420f1f7d3796225b59c2af70f8c759f669284",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1728,
+    "end": 1824,
+    "manifest_sha256": "bc3f0111acac1d9f3ff5eaf40b72d1e9daad1a56b70f750052703a0d95cb67ce",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1824,
+    "end": 1920,
+    "manifest_sha256": "3f7aee0274f8b393fb73131a427915759037d8c26e291bc40c377b2b3c9a1eea",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 1920,
+    "end": 2016,
+    "manifest_sha256": "f35378ca54e0cc29d147772bf4e9ead2916071a2d8e5169753f2eb6c4bbac1a3",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 2016,
+    "end": 2112,
+    "manifest_sha256": "87dfb22b980493ea3cdce036f05d2a0e64d4d27742a117adc43c6e721142221b",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 2112,
+    "end": 2208,
+    "manifest_sha256": "82b1b3b90bf6a66ea99cf96949ca17eaa65de746dd9a865d92af474a38fd1281",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 1886,
+    "start": 2208,
+    "end": 2304,
+    "manifest_sha256": "851cb71c745e218430b1bf84bebd9e5d294372401035bcd1f0f7f4815a441e26",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 0,
+    "end": 96,
+    "manifest_sha256": "21ebeafb44b6c9eb9d623dfcbbed66648c74dbcd27105329c785eb39eef65876",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 96,
+    "end": 192,
+    "manifest_sha256": "38be25bda53f024915e10dd85c65f6ebaa266e60b154a89c9fa7ab381430ad9e",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 192,
+    "end": 288,
+    "manifest_sha256": "d4b00e41651484481e1d6ed3d7a49c84f3ea9ba2965130a3c885408f19061917",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 288,
+    "end": 384,
+    "manifest_sha256": "76d6cd8050ee18a68b7eabbdabe8721bbadf26703896c0ad8ba0064505cbe615",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 384,
+    "end": 480,
+    "manifest_sha256": "3216a4f4976f0482970d6b9e51bd473e854b407b0762d065f4a22b2a307723d7",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 480,
+    "end": 576,
+    "manifest_sha256": "a241994dfd6d76c150d24849e7e509c71c1a33404964bf84cdc17e74d484d5e2",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 576,
+    "end": 672,
+    "manifest_sha256": "9b49e836e06f71c8d7c9864449dbbef74081f5f1858455504e6e4bf50b4b8e58",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 672,
+    "end": 768,
+    "manifest_sha256": "5a27a2909edcbf00c23349a5828689773ddc59f9bdce2b04bdc2696b452fdd86",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 768,
+    "end": 864,
+    "manifest_sha256": "62fee419d52cb23c2089e4c1e84928a917461fc2abb689677da4b8a3683e5540",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 864,
+    "end": 960,
+    "manifest_sha256": "46c3ecd195fa5d0baff353b5466b9612c85ba7e3e44f4109c69a7974b5426523",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 960,
+    "end": 1056,
+    "manifest_sha256": "e812e63957a8c55df533edac514d7eb73ee94cf91e068fc2653f0cf05ac95228",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1056,
+    "end": 1152,
+    "manifest_sha256": "64ee47c2fb4b3a82a7f28e6b1f6216fe3b5ad918006419c729c24444b84e9d54",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1152,
+    "end": 1248,
+    "manifest_sha256": "adfbde1263743b308f9c44bf77ccd1b09a607cd9775268e0fa34a791afd10731",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1248,
+    "end": 1344,
+    "manifest_sha256": "108a369e3c0fff12c640635751c2aecc3fe556a411547526250f522593d9388a",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1344,
+    "end": 1440,
+    "manifest_sha256": "d54dd898790eed76a8e85da3d90415224fed1c2d6d6d5a0b5e1bd0a3fca04fe8",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1440,
+    "end": 1536,
+    "manifest_sha256": "c2478324b427887714e5630e2e7f3c78b46c4e25c4e067569c03b5a9765362aa",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1536,
+    "end": 1632,
+    "manifest_sha256": "b94a2d16c84919b7015b4d5c44b954c12e9dfb5a5cbcf85b468e31ac372be0d2",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1632,
+    "end": 1728,
+    "manifest_sha256": "d59f492227731febdb43bf48455d803bdd7e76c65cfca5b9adbe164420e860f8",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1728,
+    "end": 1824,
+    "manifest_sha256": "4938f4dab708c146feae775eab203795a817979be47f2b1ce9cc555819c683fe",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1824,
+    "end": 1920,
+    "manifest_sha256": "040a12087fa926bfd070dfbf61e0fe72d0c541e55ac9822d46af2947556cae08",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 1920,
+    "end": 2016,
+    "manifest_sha256": "153bf7130c73d2d414ee155f763295aaa36c83026dbddd53b414f3c5211ac6d6",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 2016,
+    "end": 2112,
+    "manifest_sha256": "6aec43ad9ba142294728c300b53cf95d911660174b8ea507e8de704386c13076",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 2112,
+    "end": 2208,
+    "manifest_sha256": "6514870f4d31c924ef43c97da6ac3d07d596807ebb36e81c296858f583655469",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  },
+  {
+    "seed": 2886,
+    "start": 2208,
+    "end": 2304,
+    "manifest_sha256": "f6fd8e1054622da47fd4a6de1f82fd880c0065ae5c62b3849b971e7e8b4ee22c",
+    "environment": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.23.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA RTX 6000 Ada Generation",
+      "dtype": "torch.float16",
+      "generation_config_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    }
+  }
+]

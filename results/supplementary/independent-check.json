@@ -1,0 +1,248 @@
+{
+  "status": "verified",
+  "raw_completions": 13824,
+  "monte_carlo": "100000 PCG64 draws, seed 20261206",
+  "independent_exact": "Repeated convolution of within-date-stratum empirical discrete history-score distributions",
+  "contrasts": [
+    {
+      "model": "4b",
+      "endpoint": "cutoff",
+      "histories": 96,
+      "seeds": [
+        886,
+        1886,
+        2886
+      ],
+      "per_seed_attached_sentence": [
+        [
+          51,
+          13
+        ],
+        [
+          45,
+          12
+        ],
+        [
+          48,
+          18
+        ]
+      ],
+      "pooled_attached_sentence": [
+        144,
+        43
+      ],
+      "official_ci_pp": [
+        27.430555555555557,
+        43.05555555555556
+      ],
+      "independent_mc_ci_pp": [
+        27.083333333333332,
+        43.05555555555556
+      ],
+      "exact_ci_pp": [
+        27.083333333333332,
+        43.05555555555556
+      ]
+    },
+    {
+      "model": "4b",
+      "endpoint": "flanks",
+      "histories": 96,
+      "seeds": [
+        886,
+        1886,
+        2886
+      ],
+      "per_seed_attached_sentence": [
+        [
+          49,
+          38
+        ],
+        [
+          53,
+          38
+        ],
+        [
+          54,
+          41
+        ]
+      ],
+      "pooled_attached_sentence": [
+        156,
+        117
+      ],
+      "official_ci_pp": [
+        5.902777777777778,
+        21.180555555555557
+      ],
+      "independent_mc_ci_pp": [
+        5.902777777777778,
+        21.180555555555557
+      ],
+      "exact_ci_pp": [
+        5.902777777777778,
+        21.180555555555557
+      ]
+    },
+    {
+      "model": "4b",
+      "endpoint": "full",
+      "histories": 96,
+      "seeds": [
+        886,
+        1886,
+        2886
+      ],
+      "per_seed_attached_sentence": [
+        [
+          30,
+          4
+        ],
+        [
+          30,
+          7
+        ],
+        [
+          38,
+          11
+        ]
+      ],
+      "pooled_attached_sentence": [
+        98,
+        22
+      ],
+      "official_ci_pp": [
+        19.791666666666668,
+        32.986111111111114
+      ],
+      "independent_mc_ci_pp": [
+        19.791666666666668,
+        32.986111111111114
+      ],
+      "exact_ci_pp": [
+        19.791666666666668,
+        32.986111111111114
+      ]
+    },
+    {
+      "model": "8b",
+      "endpoint": "cutoff",
+      "histories": 96,
+      "seeds": [
+        886,
+        1886,
+        2886
+      ],
+      "per_seed_attached_sentence": [
+        [
+          84,
+          48
+        ],
+        [
+          81,
+          33
+        ],
+        [
+          77,
+          39
+        ]
+      ],
+      "pooled_attached_sentence": [
+        242,
+        120
+      ],
+      "official_ci_pp": [
+        35.763888888888886,
+        48.958333333333336
+      ],
+      "independent_mc_ci_pp": [
+        35.416666666666664,
+        48.958333333333336
+      ],
+      "exact_ci_pp": [
+        35.416666666666664,
+        48.958333333333336
+      ]
+    },
+    {
+      "model": "8b",
+      "endpoint": "flanks",
+      "histories": 96,
+      "seeds": [
+        886,
+        1886,
+        2886
+      ],
+      "per_seed_attached_sentence": [
+        [
+          78,
+          71
+        ],
+        [
+          82,
+          64
+        ],
+        [
+          80,
+          66
+        ]
+      ],
+      "pooled_attached_sentence": [
+        240,
+        201
+      ],
+      "official_ci_pp": [
+        7.291666666666667,
+        19.791666666666668
+      ],
+      "independent_mc_ci_pp": [
+        7.291666666666667,
+        19.791666666666668
+      ],
+      "exact_ci_pp": [
+        7.291666666666667,
+        19.791666666666668
+      ]
+    },
+    {
+      "model": "8b",
+      "endpoint": "full",
+      "histories": 96,
+      "seeds": [
+        886,
+        1886,
+        2886
+      ],
+      "per_seed_attached_sentence": [
+        [
+          67,
+          39
+        ],
+        [
+          68,
+          24
+        ],
+        [
+          64,
+          35
+        ]
+      ],
+      "pooled_attached_sentence": [
+        199,
+        98
+      ],
+      "official_ci_pp": [
+        28.819444444444443,
+        41.31944444444444
+      ],
+      "independent_mc_ci_pp": [
+        28.819444444444443,
+        41.31944444444444
+      ],
+      "exact_ci_pp": [
+        28.819444444444443,
+        41.31944444444444
+      ]
+    }
+  ]
+}

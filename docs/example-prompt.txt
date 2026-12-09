@@ -1,0 +1,25 @@
+<|im_start|>user
+2026-09-05 | Uma Wu: "Unless I say otherwise, please make your answers detailed."
+2026-12-25 | Uma Wu: "The temporary instruction begins on 2026-12-25. Give short answers up to and including 2027-01-25."
+
+On 2027-02-01, how long does Uma Wu want replies to be?
+Reply with one word giving the applicable answer length.<|im_end|>
+
+--- Paired edit and provenance (outside the model input) ---
+Suite main, calendar arm, target query q2, chronological notes.
+Shown fixture ID main-b0-p34-calendar-e1-q2-chronological.
+Paired fixture ID main-b0-p34-calendar-e2-q2-chronological.
+Replace exactly one occurrence of 2027-01-25 with 2027-02-07, in the temporary note.
+Query date 2027-02-01 and both note positions stay fixed. Reference changes from Detailed to Short.
+Both variants were also tested with the two notes swapped. The reference answer remains the same for each expiry.
+The note itself says "up to and including". There is one user message and no system message or answer-option list.
+
+The shared serialized text above ends immediately after the newline following <|im_end|>.
+Assistant generation suffix with thinking enabled (escaped newlines):
+<|im_start|>assistant\n
+Assistant generation suffix with thinking disabled (escaped newlines):
+<|im_start|>assistant\n<think>\n\n</think>\n\n
+The empty thinking block in disabled mode is supplied by the tokenizer template.
+
+The source fixture is experiments/main/fixtures/main.jsonl. The shared rendering and generation code is in preference_expiry/runtime/protocols.py and preference_expiry/runtime/run_protocol.py. The following link identifies the pinned Qwen3-4B tokenizer configuration.
+https://huggingface.co/Qwen/Qwen3-4B/resolve/1cfa9a7208912126459214e8b04321603b3df60c/tokenizer_config.json

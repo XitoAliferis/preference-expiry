@@ -1,0 +1,26 @@
+{
+  "raw_archive_sha256": "3937131cf291a8e319032a3345a3da9ef2a4cf805bf7eb016aac2937bd515dd7",
+  "matching_remote_and_local_reports": true,
+  "histories": 96,
+  "prompt_ids": 2304,
+  "strata": {
+    "year_boundary": 32,
+    "ordinary": 32,
+    "non_year_month_boundary": 32
+  },
+  "checked_with_prior": true,
+  "verified_completions": 13824,
+  "manifests": 144,
+  "batches": 864,
+  "conditions": 6,
+  "frozen": {
+    "PROTOCOL.txt": "2be1dcf7d5dc1c6b900ba92071d1c3d2c87812b6c51e208cb0052a0f1161fe97",
+    "fixtures/wording.jsonl": "817e817266a25178cfefdc2ffa27049e52296e5b7f233b5388d19dc015e6ad9b",
+    "generate.py": "0bbac4167e414c263807a29a0d14f0baaba0bfa25fc8d260e3a4da4da2d35ce9"
+  },
+  "per_gpu_completions": {
+    "NVIDIA H200 NVL": 864,
+    "NVIDIA RTX 6000 Ada Generation": 4608,
+    "NVIDIA RTX PRO 6000 Blackwell Server Edition": 8352
+  }
+}

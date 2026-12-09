@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "preference-expiry"
+version = "1.2.0"
+description = "Matched behavioral tests of temporary preference expiry in Qwen3"
+readme = "README.md"
+authors = [{name = "Xristopher Aliferis"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.22", "matplotlib>=3.5"]
+
+[tool.setuptools.packages.find]
+include = ["preference_expiry*", "experiments*", "analysis*"]
+namespaces = false

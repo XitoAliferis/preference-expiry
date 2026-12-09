@@ -1,0 +1,87 @@
+{
+  "scope": "Exploratory diagnostics only. Primary grades are unchanged.",
+  "formats": {
+    "letter_list_word_answer": {
+      "cases": 1200,
+      "primary_correct": 0,
+      "invalid_statuses": {
+        "malformed_answer": 1200
+      },
+      "common_invalid_answer_lines": [
+        [
+          "a. short",
+          842
+        ],
+        [
+          "b. detailed",
+          295
+        ],
+        [
+          "b",
+          63
+        ]
+      ],
+      "exploratory_recoveries": 1137,
+      "exploratory_additional_correct": 850
+    },
+    "word_no_list": {
+      "cases": 1200,
+      "primary_correct": 782,
+      "invalid_statuses": {
+        "malformed_answer": 88
+      },
+      "common_invalid_answer_lines": [
+        [
+          "long",
+          75
+        ],
+        [
+          "detail",
+          13
+        ]
+      ],
+      "exploratory_recoveries": 75,
+      "exploratory_additional_correct": 68
+    },
+    "word_sampled": {
+      "cases": 1200,
+      "primary_correct": 788,
+      "invalid_statuses": {
+        "malformed_answer": 84
+      },
+      "common_invalid_answer_lines": [
+        [
+          "long",
+          70
+        ],
+        [
+          "detail",
+          12
+        ],
+        [
+          "medium",
+          1
+        ],
+        [
+          "default",
+          1
+        ]
+      ],
+      "exploratory_recoveries": 70,
+      "exploratory_additional_correct": 60
+    },
+    "word_thinking": {
+      "cases": 1200,
+      "primary_correct": 1193,
+      "invalid_statuses": {},
+      "common_invalid_answer_lines": [],
+      "exploratory_recoveries": 0,
+      "exploratory_additional_correct": 0
+    }
+  },
+  "candidate_mass_median": {
+    "logits_a_short": 1.0000000000174243,
+    "logits_a_detailed": 1.0000000000106497,
+    "logits_words": 0.0026317334857171634
+  }
+}

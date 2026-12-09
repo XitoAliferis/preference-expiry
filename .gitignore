@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.venv/
+/.pytest_cache/
+/dist/
+/build/
+/data/raw/*.tar.gz
+model_cache/
+logs/
+outputs/
+/experiments/pilot/replayed*/
+/runtime/
+/work/
+/reproduced/

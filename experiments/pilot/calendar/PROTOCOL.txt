@@ -1,0 +1,22 @@
+Calendar boundary follow-up to the initial expiry test
+
+Before generating model responses, we fixed 32 new histories using new wording.
+Each query falls on the first or last day of a month. The design includes
+January 1, December 31, and first and last days outside the year boundary.
+For each history we test expiries one day before, on, and one day after the
+query, in chronological and reversed note order. An expiry on the query date
+is inclusive. Both directions of the preference change occur in each stratum.
+
+We run the original sampled word protocols with Qwen3-1.7B and Qwen3-4B,
+thinking off and on, with decoding base seeds 886 and 1886. The sampler,
+batch size (16), scoring rule and token cap are inherited from the initial
+study. We select 4B to retest the initial near-ceiling checkpoint and 1.7B
+to test the same behavior at an intermediate developmental score (39/100).
+
+The main replication criterion is six correct responses per history per seed.
+We also count the histories passing on both seeds (12 correct responses)
+and report descriptive Wilson intervals over histories, conditional on this
+balanced test design, generated prompts and chosen seeds. The seeds do not
+increase the denominator beyond 32. We check expiry day and month/year
+rollover with date-based rules. Calendar placement and prompt wording change
+together, so this follow-up evaluates their joint generalization.

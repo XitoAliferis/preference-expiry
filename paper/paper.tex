@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,graphicx,amsmath,amssymb,booktabs}
+\usepackage{enumitem}
+\title{When Does a Preference Expire?\\Matched Deadline Edits Expose a Year-Blind Shortcut}
+\author{Xristopher Aliferis \\ University of Waterloo}
+\begin{document}
+\raggedbottom
+\setlength{\dbltextfloatsep}{11pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\maketitle
+
+\begin{abstract}
+A user may ask for short answers only until a stated date. Once it passes, can a language model return to the user's standing preference without a reminder? An answer checked against one deadline cannot show that the model read it, so we edit only the deadline and let the correct answer flip on a fixed query date. With native thinking, Qwen3-4B and 8B answer all 12 prompts of a history correctly on 70.0\% and 92.1\% of 768 histories (mean of three seeds); without it, both pass none under exact-label scoring. Yet a rule that ignores the year also passes every main history. Editing only the expiry year defeats this shortcut, and thinking-enabled 8B still passes 80.5\% of such histories (4B: 56.0\%). In an exploratory analysis, attaching the inclusive or exclusive qualifier to the cutoff date, rather than stating it separately, helps 4B on inclusive cutoffs and hurts on exclusive ones at a 1,536-token budget. At 8B, raising the output budget from 1,536 to 4,096 tokens halves the attached form's advantage, from 42.4 to 21.2 points. Expiry benchmarks should therefore include single-field date edits.
+\end{abstract}
+
+\section{Introduction}
+A user can scope an instruction in time: ``keep it brief until Friday.'' When the date passes, an assistant should return to the user's standing preference without being reminded. Sarah usually wants detailed replies. In December she asks for short replies up to and including January~25. On February~1, the correct answer is \emph{Detailed}. Change January~25 to February~7, and it is \emph{Short}. The conversation, question and time elapsed since the request are otherwise identical. An answer checked against just one version cannot tell us whether the model used the deadline: a rule that ignores the deadline and gives every temporary request 30 days answers 98\% of our development prompts correctly.
+
+Following contrast sets \citep{gardner-etal-2020-evaluating} and CheckList's directional and invariance tests \citep{ribeiro-etal-2020-beyond}, we test expiry with minimal edits. Our contributions are:
+\begin{itemize}[nosep,leftmargin=*]
+  \item \textbf{Matched deadline edits.} Each history has two versions that differ only in the deadline, so the correct answer flips on a fixed query date.
+  \item \textbf{Diagnostic single-field edits.} A year-blind rule achieves perfect accuracy on the main histories but fails when only the expiry month or year is changed.
+  \item \textbf{A cutoff-day wording effect.} Attaching the inclusive or exclusive qualifier to the date, rather than stating it separately, changes cutoff-day accuracy; at 4B and 1,536 tokens, its direction depends on whether the day is included.
+\end{itemize}
+Of four Qwen3 checkpoints, thinking-enabled 8B does best. It passes 92.1\% of main histories and 80.5\% of year-only histories, all of which the shortcut fails.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth,trim=0 5bp 0 6bp,clip]{main-history.pdf}
+\caption{Qwen3 checkpoints on the 768 main histories (\%). Prompt accuracy is over all 9,216 main prompts per seed. The switch (4/4) requires both expiry versions correct in both note orders at the middle query. A full history (12/12) also requires all eight answers before and after it. Rates average three decoding seeds.}
+\label{fig:main}
+\end{figure*}
+
+\section{Related Work}
+Preference benchmarks test whether models follow stated preferences across long conversations \citep{zhao2025prefeval}, apply them only where the situation fits \citep{lu2026pairpref} and update them after events \citep{li2026mempabench}. Memory benchmarks add knowledge updates \citep{wu2025longmemeval}, penalize obsolete memories \citep{uddin-etal-2026-recall} or reward abstention after expiry \citep{vijayvargiya2026fade}. Temporal benchmarks probe date reasoning and temporal scope \citep{fatemi2024testoftime,wei-etal-2023-menatqa}, and \citet{ahmed2026stale} vary the evaluation date of fixed retrieved documents. ValidMem labels whether each stored fact has been superseded or has expired and asks about both the present and the past \citep{zhou-etal-2026-validity}. ValidityMem-530 treats a closed validity window and a reversion to an earlier value as separate scenarios \citep{vinayaka2026validity}. Both leave open whether a model can use a stated deadline to return to a standing preference without a new instruction. A correct answer also need not show that the model read the deadline. Our matched histories therefore vary only the expiry date, holding the query date and context fixed.
+
+\section{Experimental Design}
+\paragraph{Matched histories.}
+A \emph{history} gives a standing preference for \emph{Short} or \emph{Detailed} replies and a temporary request, the \emph{exception}, for the opposite. We balance both directions. The request starts on date $S$. Its two alternative inclusive expiry dates $E_1$ and $E_2$ and three query dates satisfy $S \le Q_1 < E_1 < Q_2 < E_2 < Q_3$. At $Q_2$, editing $E_1$ to $E_2$ flips the applicable preference while everything else stays fixed, so a correct switch must depend on the deadline. At $Q_1$ both expiries imply the temporary preference, and at $Q_3$ both imply the standing one. We display the two notes in both orders for each of the six expiry--query combinations, giving 12 separately presented prompts per history.
+
+We generate 384 matched pairs, the 768 \emph{main} histories. One history places $Q_2$ near the middle of a month. Shifting all dates together places its partner's $Q_2$ on January~1, December~31, another month's first day, or another month's last day (96 pairs each). We call these \emph{ordinary} and \emph{rollover} histories; the four boundary types are the calendar strata used for resampling. Each pair shares its wording, date format, person, preference direction and relative gaps.
+
+\paragraph{Single-field edits.}
+A model could pass the main histories while reading only part of each date. In 128 month-only and 128 year-only histories, the two expiry dates differ only in the named field. We balance date format, note wording, and whether the unedited lower-order fields (the day, and for year edits the month) agree with the edited field about whether the deadline has passed.
+
+\paragraph{Original cutoff-day test.}
+We test whether models distinguish inclusive from exclusive deadlines. In 96 histories, we query the day before, on and after the cutoff; only on the cutoff day do the two meanings imply different answers. The standing note and question also vary; the paired wording test below isolates the cutoff clause.
+
+\paragraph{Status control.}
+To separate date errors from preference selection, a cue added to the question states whether the exception is active or expired on the four middle-query prompts of 64 main histories (16 per calendar stratum).
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular*}{0.98\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+& \multicolumn{2}{c}{Main histories} & \multicolumn{2}{c}{Single-field edits} & Original cutoff-day test\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-6}
+& Ordinary & Rollover & Month only & Year only & Inclusive or exclusive\\
+Histories & 384 & 384 & 128 & 128 & 96\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Shortcut rules}}\\
+\quad Fixed 30-day rule & 0 & 0 & 0 & 0 & 0\\
+\quad Day-number rule & 100 & 0 & 0 & 0 & 0\\
+\quad Year-blind rule & \textbf{100} & \textbf{100} & \textbf{0} & \textbf{0} & 0\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Qwen3, thinking on}}\\
+\quad 4B & 69.8 & 70.2 & 62.5 {\scriptsize [56.8, 68.2]} & 56.0 {\scriptsize [49.2, 62.8]} & 50.3 {\scriptsize [40.6, 59.7]}\\
+\quad 8B & 91.0 & 93.3 & 89.1 {\scriptsize [85.2, 92.7]} & 80.5 {\scriptsize [75.0, 85.4]} & 57.3 {\scriptsize [50.0, 64.6]}\\
+\bottomrule
+\end{tabular*}
+\caption{Histories fully correct (12/12, \%) on each test. Model rates average three seeds; brackets give 95\% history-bootstrap intervals. The day-number rule picks the temporary preference when the query day number is at most the expiry day number. The year-blind rule reverses that comparison when the months differ; we constructed it after inspecting the design and scored it on the frozen prompts. The paired wording test (Table~\ref{tab:wording}) uses fresh histories and a four-answer endpoint.}
+\label{tab:controls}
+\end{table*}
+
+\paragraph{Paired wording test.}
+On 96 fresh histories, we edit only the clause after the cutoff date. The \emph{attached} form ends with \emph{, including that date.} The \emph{separate} form ends with \emph{. The exception includes that date.} The exclusive forms use \emph{excluding} and \emph{excludes}, respectively. We cross both forms with both meanings, both note orders and all three query days. Within ordinary, month-boundary and year-boundary dates (32 histories each), we balance background wording, date format and preference direction.
+
+\paragraph{Inference and scoring.}
+We toggle native thinking in the chat template of Qwen3-0.6B, 1.7B, 4B and 8B \citep{qwen2025}. Both modes use FP16, Qwen's thinking-mode sampling (temperature 0.6, top-$p$ 0.95, top-$k$ 20) and a shared ceiling of 1,536 generated tokens. All eight configurations receive the same 13,696 prompts (9,216 main, 3,072 single-field, 1,152 original cutoff-day and 256 status) at base seeds 886, 1886 and 2886. The paired wording test adds 2,304 distinct prompts for thinking-enabled 4B (primary) and 8B (replication); the other six pass at most 2 of 96 original cutoff-day histories per seed. For 8B, whose cutoff-day errors in this test are mostly truncations, we rerun those 768 prompts at 4,096 tokens.
+
+For each seed $s$, history $i$ of $N$ passes when every variant $v$ in its test set $V_i$ receives its gold label $y_{iv}$. With $\hat y_{ivs}$ the graded label, the per-seed pass rate is
+\[
+ J_s = \frac{1}{N}\sum_{i=1}^{N}\prod_{v\in V_i}
+ \mathbf{1}[\hat y_{ivs}=y_{iv}].
+\]
+We report the mean $\bar J=\frac{1}{3}\sum_s J_s$ over the three seeds. The \emph{switch} requires the four $Q_2$ answers. The \emph{full history} adds the eight answers at $Q_1$ and $Q_3$. In the paired wording test, the primary endpoint is 4/4 for each form: both meanings in both note orders on the cutoff day. We request one word without listing the labels. After any closed thinking block, the first nonblank answer line must give \emph{Short} or \emph{Detailed}, even at the ceiling. Unclosed thinking and missing or malformed labels are \emph{invalid} and score zero. Crediting all invalid answers bounds what parsing could have missed.
+
+We bootstrap main-history pairs within four calendar strata and histories from the paired wording test within its three date strata, keeping prompts, model outcomes and seeds together. The pointwise 95\% intervals describe variation across generated histories conditional on the three seeds. Additional diagnostic contrasts are exploratory. Appendix~\ref{app:settings} reports seed-specific counts.
+
+\section{Results}
+\paragraph{Does the model switch?}
+Only the larger thinking-enabled models switch reliably. The 4B model passes the switch on 85.4\% of histories and the full history on 70.0\% (Figure~\ref{fig:main}). At 8B these rates reach 96.9\% and 92.1\%. Full-history 95\% intervals are 67.1 to 72.8 at 4B and 90.6 to 93.5 at 8B. The paired full-history difference between 8B and 4B is 22.1 percentage points (95\% interval 19.1 to 25.2; Table~\ref{tab:contrasts}).
+
+With thinking disabled, no size passes any full history under exact-label scoring. Formatting does not explain this at 4B and 8B: crediting every invalid answer still allows at most 20/768 and 9/768 full passes per seed. At 1.7B the same credit allows 430/768, because most of its histories contain no wrong label, only correct or invalid answers.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrl@{}}
+\toprule
+Qwen3 & Attached & Separate & Diff.\ [95\% CI]\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Primary: both meanings, both orders (4/4)}}\\
+4B & 50.0 & 14.9 & \(+35.1\) [\(+27.4\), \(+43.1\)] \\
+8B & 84.0 & 41.7 & \(+42.4\) [\(+35.4\), \(+49.0\)] \\
+8B, 4k tok. & 96.2 & 75.0 & \(+21.2\) [\(+15.6\), \(+26.7\)] \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Exploratory: one meaning, both orders (2/2)}}\\
+4B, inclusive & 89.9 & 19.8 & \(+70.1\) [\(+62.8\), \(+77.1\)] \\
+4B, exclusive & 54.5 & 76.0 & \(-21.5\) [\(-29.5\), \(-13.5\)] \\
+8B, inclusive & 99.0 & 66.3 & \(+32.6\) [\(+26.4\), \(+39.2\)] \\
+8B, exclusive & 85.1 & 60.4 & \(+24.7\) [\(+17.7\), \(+31.9\)] \\
+\bottomrule
+\end{tabular*}
+\caption{Paired wording test: histories whose cutoff-day answers are all correct (\%), with thinking enabled on 96 fresh histories, averaged over three seeds. Diff.\ is attached minus separate, in points. The 4k row uses 4,096 tokens; all others use 1,536.}
+\label{tab:wording}
+\end{table}
+
+\paragraph{Which date fields matter?}
+Partial credit does not require reading the deadline. The fixed 30-day rule keeps the exception active on its start date and the next 29 days. It ignores the deadline, so it gives the same answer for both deadlines at $Q_2$, yet it answers ten of twelve prompts correctly on 444/768 histories. Requiring all 12 rules it out, but not every shortcut. The year-blind rule never reads the year. When the query and expiry months match, it keeps the exception if the query day number is at most the expiry day number; when the months differ, it keeps the exception if the query day number is greater. This rule passes all 768 main histories, whereas the day-number rule, which lacks the reversal, fails every rollover history (Table~\ref{tab:controls}).
+
+Editing only the expiry year defeats the year-blind rule: for a May~27, 2021 query, expiries of April~22, 2020 and April~22, 2022 require opposite answers. Enabled 8B fully passes 80.5\% of year-only histories, and 4B passes 56.0\%. A full pass shows that the answers tracked the edited year on that history, though not which date-comparison procedure produced them. We also find no evidence that 8B's few errors cluster where the year-blind rule fails. At the middle query, where the year edit flips the answer, 8B answers incorrectly on 20/768 prompts (2.6\%) where the rule fails and 13/768 (1.7\%) where it succeeds, over three seeds (difference $+0.9$ points, 95\% interval $-0.9$ to $+2.7$). Across all three query dates the difference is $-0.8$ points ($-2.1$ to $+0.4$).
+
+\paragraph{Does the cutoff day count?}
+Both models often fail on the cutoff day: enabled 4B and 8B get all four cutoff-day answers right on only 58.0\% and 63.5\% of original cutoff-day histories. Because that test also varies other wording, the paired wording test changes only the cutoff clause. At 4B, the attached form gets all four cutoff-day answers right on 50.0\% of histories, against 14.9\% for the separate form (Table~\ref{tab:wording}). Invalid answers do not explain this gap: crediting every invalid separate-form answer allows at most 102 of 288 history--seed passes, versus 144 for the attached form.
+
+At 4B, the wording effect reverses with the meaning (exploratory). Scoring each meaning separately, the attached form helps when the cutoff day is included and hurts when it is excluded (Table~\ref{tab:wording}). The inclusive gap comes mainly from wrong answers: the separate form gives 231 wrong labels among 494 valid ones, against nine of 555 for the attached form. The exclusive gap is partly truncation: the attached form gives 88 wrong labels and 89 truncations, against 15 and 58 for the separate form (Table~\ref{tab:cutoff-errors}).
+
+At 8B, about half of the wording gap is a token-budget effect. At 1,536 tokens, 213 of the separate form's 246 cutoff-day errors are truncations. Raising the ceiling to 4,096 tokens lifts the separate form to 75.0\% of histories and the attached form to 96.2\% (Table~\ref{tab:wording}), halving the gap from 42.4 to 21.2 points (paired 95\% interval for the reduction, 15.3 to 26.7). Of the separate form's 82 remaining errors, 81 are valid wrong labels and one is truncated, so truncation no longer explains the remaining gap.
+
+
+\section{Discussion and Limitations}
+Two lessons follow from these results. First, perfect main-history scores do not show that a model reads every date field: the year-blind rule earns them too, so expiry benchmarks should include single-field edits. Second, failures without thinking extend beyond date reasoning: on the 64 status-control histories, stating the exception's status raises the disabled-4B switch rate only from zero to 15.6\% (gain 15.6 points, 95\% interval 7.8 to 24.0), and the enabled-4B rate from 90.1\% to 94.8\% ($-0.5$ to $+9.9$). The cue also adds text, and without an equal-length neutral control its gains cannot be attributed to the status information alone. Thinking also increases computation and median output length (one to 317 tokens on main prompts), so the on/off contrast cannot isolate deliberation.
+
+Our design has several limitations. All main-history queries fall on or after the exception's start, leaving sensitivity to the start date untested. Year-only edits span longer intervals than month-only edits, so their lower scores are hard to attribute to the edited field alone. The two wording forms differ in both syntax and vocabulary, and only 8B was rerun at 4,096 tokens, so the 4B reversal may partly reflect truncation. Finally, we test one model family on synthetic English prompts and measure whether models name the applicable preference with both notes visible, not whether their replies actually change.
+
+\section{Conclusion}
+With thinking enabled, Qwen3-4B and 8B fully pass 70.0\% and 92.1\% of main histories, returning to the standing preference after expiry, yet a year-blind rule passes all of them. Single-field edits separate the two: thinking-enabled 8B still passes 80.5\% of year-only histories. On the cutoff day, wording also matters: at 4B and 1,536 tokens its effect reverses with the meaning (exploratory), and at 8B a larger output budget halves the gap between forms. Testing when a preference expires therefore requires edits that isolate each part of the date.
+
+\section*{AI assistance}
+OpenAI Codex assisted with code, result verification, and revising the text.
+
+\clearpage
+\bibliography{references}
+\appendix
+\input{appendix}
+\end{document}

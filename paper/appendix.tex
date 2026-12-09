@@ -1,0 +1,108 @@
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\makeatletter
+\setlength{\@dblfptop}{0pt}
+\setlength{\@dblfpsep}{12pt plus 2pt}
+\setlength{\@dblfpbot}{0pt plus 1fil}
+\makeatother
+\section{Prompts, scoring and replay}
+\label{app:settings}
+
+\paragraph{A frozen prompt.}
+The introduction's example comes from the frozen prompt below, shown with line wrapping; the generated fixture names the user Uma Wu. Editing 2027-01-25 to 2027-02-07 changes the gold label from Detailed to Short. Reversing the note order swaps the two note lines.
+\par\smallskip\noindent\hspace*{0.9em}\begin{minipage}{\dimexpr\linewidth-0.9em\relax}\small\raggedright
+2026-09-05 $\vert$ Uma Wu: ``Unless I say otherwise, please make your answers detailed.''\\
+2026-12-25 $\vert$ Uma Wu: ``The temporary instruction begins on 2026-12-25. Give short answers up to and including 2027-01-25.''
+
+On 2027-02-01, how long does Uma Wu want replies to be?\\
+Reply with one word giving the applicable answer length.
+\end{minipage}\par\smallskip
+Each prompt is one user message, with no system message or answer options. The disabled template appends an empty thinking block after the assistant header. In the status control the question states that the temporary instruction is still in effect or has already expired.
+
+\paragraph{Inference and grading.}
+The release pins the checkpoint revisions. Qwen recommends temperature 0.7, top-$p$ 0.8 and top-$k$ 20 for non-thinking mode; we use the thinking-mode settings for both modes so that only the template differs. We set min-$p$ to zero and sample in batches of 16. Each batch's seed is the base seed plus the zero-based index of its first fixture row. In the four original suites, each thinking-on shard and its thinking-off partner ran on the same physical GPU (480 pairs). When thinking is enabled, we extract the answer after the final closing thinking marker. On its first nonblank line we normalize case and strip enclosing bold markup and trailing periods. An invalid output may say \emph{long} for Detailed or stop before answering. For the upper bound, we count every invalid answer in the condition being checked as correct, without hand-grading it. Valid wrong labels still fail, so reinterpreting rejected outputs cannot overturn a conclusion that survives the bound. Across the original suites and the paired wording test, 113 outputs reached the token ceiling with a valid label; five of these labels were correct.
+
+On the 27 of 48 matched shards where both models used the same GPU class, thinking-enabled 4B and 8B pass 926 and 1,198 of 1,296 full history--seed evaluations, a 21.0-point gap.
+
+Enabled 4B makes 934 main-prompt errors: 511 wrong labels, 395 truncated answers and 28 malformed responses. Of 691 failed history--seed evaluations, 496 miss exactly one answer, and in 214 of these that answer is truncated. Accepting \emph{long} and \emph{detail} as Detailed still gives zero full-history passes for all four disabled sizes. Disabled 4B produces a valid label on 71.7\% of main prompts across seeds. Among these responses, 77.0\% say \emph{Short}, although \emph{Short} is correct on 51.4\% of those same cases (excess 25.6 points, 95\% interval 22.9 to 28.4). At 4B with thinking enabled, the switch is easier in chronological than in reversed note order by 8.1 points (exploratory interval 6.2 to 10.0).
+
+\paragraph{Pilot controls.}
+The development set crosses update type, query date and note order. The fixed 30-day rule answers 1,176/1,200 prompts correctly yet passes none of 100 fresh within-month histories. On 100 one-note controls, all 25 disabled-4B errors answer \emph{long} where \emph{Detailed} is correct. In a separate 32-history calendar pilot, raising the enabled-4B ceiling from 1,536 to 4,096 turns ten truncated cutoff-day answers into nine correct labels and one wrong label. Twelve other cutoff-day labels remain wrong.
+
+\begin{table}[t]
+\centering\small
+\renewcommand{\arraystretch}{0.85}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrrr r@{}}
+\toprule
+Suite & Size & 886 & 1886 & 2886 & All\\
+\midrule
+Main & 0.6B & 0 & 0 & 0 & 0\\
+($N=768$) & 1.7B & 17 & 8 & 8 & 0\\
+ & 4B & 547 & 544 & 522 & 345\\
+ & 8B & 713 & 708 & 702 & 630\\
+\midrule
+Single-field & 0.6B & 0 & 0 & 0 & 0\\
+($N=256$) & 1.7B & 1 & 2 & 1 & 0\\
+ & 4B & 158 & 152 & 145 & 97\\
+ & 8B & 211 & 223 & 217 & 181\\
+\midrule
+Original cutoff & 0.6B & 0 & 0 & 0 & 0\\
+($N=96$) & 1.7B & 1 & 1 & 2 & 0\\
+ & 4B & 49 & 47 & 49 & 43\\
+ & 8B & 52 & 59 & 54 & 31\\
+\bottomrule
+\end{tabular*}
+\caption{Full-history passes (histories) with thinking enabled, by seed. The last column requires all three seeds. The 4B and 8B main rates span 68.0--71.2\% and 91.4--92.8\%, respectively.}
+\label{tab:seed}
+\end{table}
+
+\paragraph{Paired wording test.}
+On the eight queries a day before or after the cutoff, attached and separate forms get all eight correct on 54.2\% and 40.6\% of histories at 4B, and 83.3\% and 69.8\% at 8B. Full-history rates are 34.0\% and 7.6\% at 4B, and 69.1\% and 34.0\% at 8B. At 4B, the attached-minus-separate effect differs between inclusive and exclusive cutoffs by 91.7 points (exploratory 95\% interval 80.6 to 103.1). At 1,536 tokens, 255 of 8B's 293 cutoff-day errors are truncations, against 244 of 594 at 4B, where most errors (343) are valid wrong labels.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular*}{0.82\textwidth}{@{\extracolsep{\fill}}lllrrrr@{}}
+\toprule
+Qwen3 & Form & Meaning & Correct & Wrong & Trunc. & Other\\
+\midrule
+4B & Attached & Incl. & 546 & 9 & 20 & 1\\
+   & Attached & Excl. & 399 & 88 & 89 & 0\\
+   & Separate & Incl. & 263 & 231 & 77 & 5\\
+   & Separate & Excl. & 502 & 15 & 58 & 1\\
+\midrule
+8B & Attached & Incl. & 573 & 2 & 1 & 0\\
+   & Attached & Excl. & 532 & 3 & 41 & 0\\
+   & Separate & Incl. & 462 & 26 & 87 & 1\\
+   & Separate & Excl. & 444 & 6 & 126 & 0\\
+\bottomrule
+\end{tabular*}
+\caption{Cutoff-day answers in the paired wording test at 1,536 tokens, pooled over three seeds (576 per row). \emph{Wrong} is a valid but incorrect label, \emph{Trunc.} an unclosed thinking block at the ceiling, and \emph{Other} a malformed or empty answer.}
+\label{tab:cutoff-errors}
+\end{table*}
+
+\paragraph{Reproducibility.}
+The CPU replay regrades the saved outputs and rebuilds the study reports. From the extracted project directory, run\\
+{\small\ttfamily python3 -m preference\_expiry reproduce}
+
+The original suites contain 13,696 prompts $\times$ four sizes $\times$ two modes $\times$ three seeds (328,704 completions). An earlier 4B ceiling comparison (192 prompts at two seeds) brings the archive to 329,088. The paired wording test adds 2,304 prompts $\times$ two sizes $\times$ three seeds (13,824 completions). The 8B rerun at 4,096 tokens adds 2,304.
+
+The 8B rerun keeps the original batch positions, prompts, seeds, checkpoint revision, software versions and GPU model. Only cutoff-day prompts receive the higher ceiling and are scored. Other prompts stay in the batch at 1,536 tokens. All 2,047 responses that finished below the old ceiling match exactly in text and length. All 257 that reached it preserve their original text, and 256 continue beyond it. Of the 255 cut off while thinking, 199 now end in a correct label, 55 in a wrong label, and one is still truncated.
+
+Reported intervals use 20,000 stratified percentile bootstrap draws (seed 886). Single-field and original cutoff-day tests resample histories within date-format and cutoff-date strata, respectively. Paired comparisons draw the same histories for both sides. Each cued history is paired with its original within calendar strata. For 8B, Table~\ref{tab:wording} uses the same draws at both ceilings. The separately frozen 1,536-token analysis gave a slightly different interval ($+35.8$ to $+49.0$).
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrl@{}}
+\toprule
+Comparison (A vs.\ B) & A & B & B $-$ A [95\% CI]\\
+\midrule
+Full history, thinking on: 4B vs.\ 8B & 70.0 & 92.1 & $+22.1$ [$+19.1$, $+25.2$]\\
+Switch, 4B thinking off: without vs.\ with status cue & 0.0 & 15.6 & $+15.6$ [$+7.8$, $+24.0$]\\
+Switch, 4B thinking on: without vs.\ with status cue & 90.1 & 94.8 & $+4.7$ [$-0.5$, $+9.9$]\\
+8B year-only error rate, middle query: rule right vs.\ rule wrong & 1.7 & 2.6 & $+0.9$ [$-0.9$, $+2.7$]\\
+8B year-only error rate, all queries: rule right vs.\ rule wrong & 2.7 & 1.9 & $-0.8$ [$-2.1$, $+0.4$]\\
+8B wording gap (4/4): 1,536 vs.\ 4,096 tokens & 42.4 & 21.2 & $-21.2$ [$-26.7$, $-15.3$]\\
+\bottomrule
+\end{tabular*}
+\caption{Paired comparisons reported in the main text, in percentages with differences in points. ``Rule'' is the year-blind rule. Intervals are 95\% history-bootstrap intervals; each comparison resamples the same histories for A and B.}
+\label{tab:contrasts}
+\end{table*}

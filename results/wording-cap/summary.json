@@ -1,0 +1,155 @@
+{
+  "attached_minus_sentence": {
+    "gap_1536": {
+      "ci95_pp": [
+        35.4167,
+        48.9583
+      ],
+      "difference_pp": 42.3611
+    },
+    "gap_4096": {
+      "ci95_pp": [
+        15.625,
+        26.7361
+      ],
+      "difference_pp": 21.1806
+    },
+    "gap_change": {
+      "ci95_pp": [
+        -26.7361,
+        -15.2778
+      ],
+      "difference_pp": -21.1806
+    }
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 886,
+    "strata": [
+      "ordinary",
+      "non_year_month_boundary",
+      "year_boundary"
+    ],
+    "unit": "history"
+  },
+  "four_answer_cutoff_passes": {
+    "1536": {
+      "attached": {
+        "ceiling_if_all_invalid_correct": 283,
+        "cutoff_answers": {
+          "correct": 1105,
+          "thinking_truncated": 42,
+          "wrong_valid_label": 5
+        },
+        "history_seed_evaluations": 288,
+        "passes": 242,
+        "passes_by_seed": [
+          84,
+          81,
+          77
+        ],
+        "two_order_passes_by_meaning": {
+          "exclusive": 245,
+          "inclusive": 285
+        }
+      },
+      "sentence": {
+        "ceiling_if_all_invalid_correct": 260,
+        "cutoff_answers": {
+          "correct": 906,
+          "empty_answer": 1,
+          "thinking_truncated": 213,
+          "wrong_valid_label": 32
+        },
+        "history_seed_evaluations": 288,
+        "passes": 120,
+        "passes_by_seed": [
+          48,
+          33,
+          39
+        ],
+        "two_order_passes_by_meaning": {
+          "exclusive": 174,
+          "inclusive": 191
+        }
+      }
+    },
+    "4096": {
+      "attached": {
+        "ceiling_if_all_invalid_correct": 277,
+        "cutoff_answers": {
+          "correct": 1141,
+          "wrong_valid_label": 11
+        },
+        "history_seed_evaluations": 288,
+        "passes": 277,
+        "passes_by_seed": [
+          94,
+          93,
+          90
+        ],
+        "two_order_passes_by_meaning": {
+          "exclusive": 279,
+          "inclusive": 286
+        }
+      },
+      "sentence": {
+        "ceiling_if_all_invalid_correct": 217,
+        "cutoff_answers": {
+          "correct": 1070,
+          "thinking_truncated": 1,
+          "wrong_valid_label": 81
+        },
+        "history_seed_evaluations": 288,
+        "passes": 216,
+        "passes_by_seed": [
+          73,
+          72,
+          71
+        ],
+        "two_order_passes_by_meaning": {
+          "exclusive": 262,
+          "inclusive": 241
+        }
+      }
+    }
+  },
+  "original_thinking_truncations_at_4096": {
+    "attached": {
+      "correct": 36,
+      "wrong_valid_label": 6
+    },
+    "sentence": {
+      "correct": 163,
+      "thinking_truncated": 1,
+      "wrong_valid_label": 49
+    }
+  },
+  "verification": {
+    "batches": 432,
+    "completions_by_gpu_model": {
+      "NVIDIA H200 NVL": 96,
+      "NVIDIA RTX 6000 Ada Generation": 1248,
+      "NVIDIA RTX PRO 6000 Blackwell Server Edition": 960
+    },
+    "completions_per_cap": 2304,
+    "cutoff_prompts": 768,
+    "histories": 96,
+    "original_batch_size": 16,
+    "original_text_match": {
+      "at_original_ceiling": {
+        "different": 0,
+        "matched": 257
+      },
+      "finished_below_original_ceiling": {
+        "different": 0,
+        "matched": 2047
+      }
+    },
+    "seeds": [
+      886,
+      1886,
+      2886
+    ]
+  }
+}

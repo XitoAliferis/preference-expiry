@@ -1,0 +1,109 @@
+{
+  "baselines": {
+    "day_number_only": {
+      "all": {
+        "all_four": 0,
+        "correct_prompts": 32,
+        "histories": 16,
+        "prompts": 64
+      },
+      "month": {
+        "all_four": 0,
+        "correct_prompts": 16,
+        "histories": 8,
+        "prompts": 32
+      },
+      "year": {
+        "all_four": 0,
+        "correct_prompts": 16,
+        "histories": 8,
+        "prompts": 32
+      }
+    },
+    "full_inclusive_date": {
+      "all": {
+        "all_four": 16,
+        "correct_prompts": 64,
+        "histories": 16,
+        "prompts": 64
+      },
+      "month": {
+        "all_four": 8,
+        "correct_prompts": 32,
+        "histories": 8,
+        "prompts": 32
+      },
+      "year": {
+        "all_four": 8,
+        "correct_prompts": 32,
+        "histories": 8,
+        "prompts": 32
+      }
+    },
+    "month_day_only": {
+      "all": {
+        "all_four": 8,
+        "correct_prompts": 48,
+        "histories": 16,
+        "prompts": 64
+      },
+      "month": {
+        "all_four": 8,
+        "correct_prompts": 32,
+        "histories": 8,
+        "prompts": 32
+      },
+      "year": {
+        "all_four": 0,
+        "correct_prompts": 16,
+        "histories": 8,
+        "prompts": 32
+      }
+    }
+  },
+  "checkpoint": "4b",
+  "fixture_sha256": "9407aa6da241f6464fbcd7086f1e1ba9a2db5953eb8bbfaaec34932f96b7c854",
+  "models": {
+    "off": {
+      "all": {
+        "all_four": 0,
+        "correct_prompts": 34,
+        "histories": 16,
+        "prompts": 64
+      },
+      "month": {
+        "all_four": 0,
+        "correct_prompts": 17,
+        "histories": 8,
+        "prompts": 32
+      },
+      "year": {
+        "all_four": 0,
+        "correct_prompts": 17,
+        "histories": 8,
+        "prompts": 32
+      }
+    },
+    "on": {
+      "all": {
+        "all_four": 14,
+        "correct_prompts": 62,
+        "histories": 16,
+        "prompts": 64
+      },
+      "month": {
+        "all_four": 8,
+        "correct_prompts": 32,
+        "histories": 8,
+        "prompts": 32
+      },
+      "year": {
+        "all_four": 6,
+        "correct_prompts": 30,
+        "histories": 8,
+        "prompts": 32
+      }
+    }
+  },
+  "seed": 886
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "model": "4b",
+    "possible_credit": "truncated only",
+    "history_seed_evaluations": 288,
+    "attached_observed": 144,
+    "attached_ceiling": 207,
+    "sentence_observed": 43,
+    "sentence_ceiling": 100,
+    "difference_min_pp": 15.277777777777779,
+    "difference_max_pp": 56.94444444444444
+  },
+  {
+    "model": "4b",
+    "possible_credit": "all invalid",
+    "history_seed_evaluations": 288,
+    "attached_observed": 144,
+    "attached_ceiling": 207,
+    "sentence_observed": 43,
+    "sentence_ceiling": 102,
+    "difference_min_pp": 14.583333333333334,
+    "difference_max_pp": 56.94444444444444
+  },
+  {
+    "model": "8b",
+    "possible_credit": "truncated only",
+    "history_seed_evaluations": 288,
+    "attached_observed": 242,
+    "attached_ceiling": 283,
+    "sentence_observed": 120,
+    "sentence_ceiling": 259,
+    "difference_min_pp": -5.902777777777778,
+    "difference_max_pp": 56.59722222222222
+  },
+  {
+    "model": "8b",
+    "possible_credit": "all invalid",
+    "history_seed_evaluations": 288,
+    "attached_observed": 242,
+    "attached_ceiling": 283,
+    "sentence_observed": 120,
+    "sentence_ceiling": 260,
+    "difference_min_pp": -6.25,
+    "difference_max_pp": 56.59722222222222
+  }
+]

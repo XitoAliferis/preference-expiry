@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or the accompanying dataset, please cite this research artifact."
+type: software
+title: "When Does a Preference Expire? Matched Deadline Edits Expose a Year-Blind Shortcut"
+authors:
+  - family-names: Aliferis
+    given-names: Xristopher
+version: "1.2.0"
+repository-code: "https://github.com/XitoAliferis/preference-expiry"

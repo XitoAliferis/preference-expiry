@@ -1,0 +1,10 @@
+Secondary sensitivity check on the original 100 within-month histories
+
+We fixed this check before reading any calendar-boundary predictions or
+running the alternative sampler. It reuses the original end_dates.jsonl,
+Qwen3-4B, native thinking disabled, one-word prompt and 1,536-token cap.
+Each of two base seeds (886 and 1886) is evaluated with temperature 0.6
+and top-p 0.95, then with Qwen's recommended non-thinking settings,
+temperature 0.7 and top-p 0.8. Both retain top-k 20 and min-p zero.
+The primary descriptive comparison is the count out of 100 histories
+that receive all four correct answers under each sampler and seed.
